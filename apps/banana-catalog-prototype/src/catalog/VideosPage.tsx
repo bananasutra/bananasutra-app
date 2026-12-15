@@ -32,7 +32,7 @@ import {
   catalogInfiniteScrollStorageKey,
   useCatalogInfiniteScroll,
 } from './useCatalogInfiniteScroll'
-import { youtubeAspectRatioFromFormat } from './youtubeAspectRatio'
+import { youtubeAspectRatioFromFormat, youtubeFormatIsVertical } from './youtubeAspectRatio'
 import { CatalogMediaOutbound } from './CatalogMediaOutbound'
 import { YoutubeEmbeddedPlayer } from './YouTubeEmbed'
 import { featuredYoutubeSongPageHref } from './featuredYoutubeSongPageHref'
@@ -98,8 +98,8 @@ function collectDistinctSorted(videos: YouTubeCatalogVideo[], getter: (v: YouTub
 type VideoFacetChipKey = 'sutra' | 'topic' | 'intention'
 
 function isVerticalFormat(video: YouTubeCatalogVideo): boolean {
-  const f = (video.format || '').trim().toLowerCase()
-  return f.includes('9:16') || f.includes('vertical') || f === 'shorts'
+  // Accepts `9:16` and `9x16` (Airtable entries use both spellings).
+  return youtubeFormatIsVertical(video.format)
 }
 
 function hashString(input: string): number {

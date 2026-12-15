@@ -12,7 +12,10 @@ EPs: sutra comes only from the EP row’s lyrics_id field (comma-separated).
 
 EP songbook title: if the EP CSV has ep_songbook_title, it is filled from
 SONGs.songbook for each EP lyrics_id. Multiple distinct songbooks are joined with
-\" · \" in lyrics_id order (deduped).
+"," in lyrics_id order (deduped), matching Airtable's linked-field export.
+
+NOTE (R105): build_sc_final_v4.py now applies LYRICS as master for EP sutra +
+ep_songbook_title on every run, so this tool is only needed for one-off repairs.
 """
 
 from __future__ import annotations
@@ -61,7 +64,7 @@ def load_song_sutra_and_songbook(
 def ep_songbook_title_from_ids(
     ids: list[str], songbook_by_lid: dict[str, str]
 ) -> str:
-    """Distinct songbook strings in lyrics_id order, joined with \" · \"."""
+    """Distinct songbook strings in lyrics_id order, joined with "," (Airtable linked-field format)."""
     seen: list[str] = []
     for lid in ids:
         v = songbook_by_lid.get(lid, "").strip()
@@ -71,7 +74,7 @@ def ep_songbook_title_from_ids(
         return ""
     if len(seen) == 1:
         return seen[0]
-    return " · ".join(seen)
+    return ",".join(seen)
 
 
 def majority_sutra(ids: list[str], song_sutra: dict[str, str]) -> str | None:

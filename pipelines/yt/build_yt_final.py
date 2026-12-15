@@ -70,6 +70,8 @@ OUT_NEW_QA = OUT_DIR / "YT-NEW-VIDEOS-QA.csv"
 OUT_DRIFT = OUT_DIR / "YT-LYRICS-ID-DRIFT.csv"
 OUT_DROPPED = OUT_DIR / "YT-DROPPED-VIDEOS.csv"
 OUT_REPORT = OUT_DIR / "YT-SYNC-REPORT.csv"
+# Report of sutra / video_songbook values realigned to LYRICS (the master record).
+OUT_LYRICS_MASTER_SYNC = OUT_DIR / "YT-LYRICS-MASTER-SYNC.csv"
 
 HIGH_CONF = 85
 MEDIUM_CONF = 70
@@ -398,14 +400,18 @@ def build_row(scrape, snap, resolved_lid):
     if resolved_lid:
         out["lyrics_id"] = resolved_lid
 
-    # Inherit from LYRICS
+    # Inherit from LYRICS — LYRICS is the master record for title, sutra and
+    # songbook whenever the video carries a valid lyrics_id.
     normalized = normlid(out["lyrics_id"])
     if normalized and normalized in lyrics_idx:
         out["lyrics_title"] = lyrics_idx[normalized]["title"]
         out["sutra"] = lyrics_idx[normalized]["sutra"]
         out["video_songbook"] = lyrics_idx[normalized]["songbook"]
     else:
-        # No valid lyrics_id: leave lyrics_title blank, fall back to scrape sutra pre-fill
+        # No valid lyrics_id: leave lyrics_title blank. Keep the curator's
+        # Airtable sutra; only pre-fill from the scrape when Airtable has none.
+        if snap and (snap.get("sutra") or "").strip():
+            out["sutra"] = (snap.get("sutra") or "").strip()
         if scrape and not out.get("sutra"):
             out["sutra"] = (scrape.get("sutra") or "").strip()
 
@@ -564,6 +570,18 @@ _n_vid = overlay_enrich_csv(
     ("sc_track_id", "sc_url", "sc_track_title", "vid_match", "vid_delta_sec"),
 )
 print(f"  ✓ Media match columns filled from enrich/: {_n_vid} videos")
+# One spelling for aspect ratios: `9x16` / `16x9` (as typed in QA) become
+# `9:16` / `16:9`, the form the app and Airtable options use.
+_FORMAT_X_RE = re.compile(r"(\d+)\s*[xX×]\s*(\d+)")
+_n_fmt = 0
+for _r in final_rows:
+    _f = (_r.get("format") or "").strip()
+    _nf = _FORMAT_X_RE.sub(r"\1:\2", _f)
+    if _nf != _f:
+        _r["format"] = _nf
+        _n_fmt += 1
+if _n_fmt:
+    print(f"  ✓ format normalized to W:H on {_n_fmt} video(s)")
 write_csv(OUT_FINAL, FINAL_FIELDS, final_rows)
 dated_final = dated_copy(OUT_FINAL)
 print(f"  {OUT_FINAL.name} ({len(final_rows)} rows)")
@@ -588,6 +606,27 @@ write_csv(OUT_DROPPED, [
     "video_id", "title", "lyrics_id", "lyrics_title", "last_status", "note",
 ], dropped_rows)
 print(f"  {OUT_DROPPED.name} ({len(dropped_rows)} rows)")
+
+# LYRICS-master sync report: what this import changes vs current Airtable.
+master_rows = []
+for r in final_rows:
+    snap_r = snap_by_id.get(r["video_id"])
+    if not snap_r:
+        continue
+    for field in ("sutra", "video_songbook"):
+        a = (snap_r.get(field) or "").strip()
+        b = (r.get(field) or "").strip()
+        if a != b:
+            master_rows.append({
+                "video_id": r["video_id"], "title": r.get("title", ""),
+                "lyrics_id": r.get("lyrics_id", ""), "field": field,
+                "airtable_value": a, "new_value": b,
+            })
+write_csv(OUT_LYRICS_MASTER_SYNC, [
+    "video_id", "title", "lyrics_id", "field", "airtable_value", "new_value",
+], master_rows)
+print(f"  {OUT_LYRICS_MASTER_SYNC.name} ({len(master_rows)} sutra/songbook value(s) "
+      f"realigned to LYRICS vs current Airtable)")
 
 # Sync report: one-row summary
 write_csv(OUT_REPORT, list(stats.keys()) + ["run_date", "snapshot"], [
