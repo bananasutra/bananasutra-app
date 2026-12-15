@@ -59,5 +59,10 @@ export const CATALOG_REDIRECT_ENTRIES = [
     "from": "/songs/the-seven-sutras-of-banana",
     "to": "/songs/seven-sutras-gone-banana/",
     "reason": "L-383 rename"
+  },
+  {
+    "from": "/songs/we-remember-what-we-remember-what-we-feel",
+    "to": "/songs/we-remember-when-we-remember-what-we-feel",
+    "reason": "Song rename"
   }
 ] as const
