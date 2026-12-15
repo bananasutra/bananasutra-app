@@ -1,10 +1,10 @@
 {
-  "snapshot_date": "2026-11-20",
-  "songs": 416,
-  "details": 416,
-  "featured_with_in_app_playback": 222,
-  "featured_with_sc_catalog_listen": 22,
-  "featured_lyrics_only": 194,
+  "snapshot_date": "2026-12-14",
+  "songs": 417,
+  "details": 417,
+  "featured_with_in_app_playback": 225,
+  "featured_with_sc_catalog_listen": 21,
+  "featured_lyrics_only": 192,
   "facet_keys": [
     "sutra",
     "light_shadow",
@@ -21,8 +21,8 @@
   "songbooks": 39,
   "top_tracks_per_song": 4,
   "like_weight": 40,
-  "youtube_lyrics_ids": 231,
-  "youtube_video_rows": 521,
+  "youtube_lyrics_ids": 234,
+  "youtube_video_rows": 530,
   "youtube_rows_missing_lyrics_id": 17,
   "youtube_playlists_catalog": 40,
   "youtube_playlists_featured": 0,
@@ -30,8 +30,8 @@
   "home_quotes": 156,
   "muses_catalog": 196,
   "quotes_wall": 156,
-  "track_catalog_rows": 886,
-  "related_song_links_written": 2572,
+  "track_catalog_rows": 899,
+  "related_song_links_written": 2582,
   "edition_rows_missing_links_count": 0,
   "edition_rows_missing_links": [],
   "sc_tracks_full_v4_csv": "pipelines/sc/outputs/AT-TRACKS-FULL-v4.csv",
@@ -41,59 +41,59 @@
   "sc_cover_art_overrides_lyrics_ids": 3,
   "sc_cover_art_overrides_ep_urls": 1,
   "sc_catalog_automatch_review_csv": "apps/banana-catalog-prototype/src/data/generated/sc_catalog_listen_automatch_review.csv",
-  "sc_catalog_automatch_rows": 22,
+  "sc_catalog_automatch_rows": 21,
   "sc_catalog_automatch_source_counts": {
     "export_title": 6,
-    "full_v4": 16
+    "full_v4": 15
   },
   "inputs": {
     "lyrics": {
-      "path": "AIRTABLE/snapshots/2026-11-20/clean/lyrics-2026-11-20.csv",
-      "sha256": "d97e569b13e9b3653557b084fd09c9fe5d7f71d88747ea747293797394d933be",
-      "rows": 437
+      "path": "AIRTABLE/snapshots/2026-12-14/clean/lyrics-2026-12-14.csv",
+      "sha256": "04af7eb69ae4638dae63e57b940d777d513521ff88f34e9192c91b0c195d4838",
+      "rows": 438
     },
     "sc_tracks": {
-      "path": "AIRTABLE/snapshots/2026-11-20/clean/sc_tracks-2026-11-20.csv",
-      "sha256": "90ac2706213c0fd38277d2100339ebfd34b58bb3f34d2c670f3b57f13c3332d0",
-      "rows": 886
+      "path": "AIRTABLE/snapshots/2026-12-14/clean/sc_tracks-2026-12-14.csv",
+      "sha256": "18f404df995edf59ad2ae3cfa364f1421a55bf59fa12461b7ba93fef4ec5e96d",
+      "rows": 899
     },
     "sc_eps": {
-      "path": "AIRTABLE/snapshots/2026-11-20/clean/sc_eps-2026-11-20.csv",
-      "sha256": "07302c8751bab5e22ed4eb086fd466bf16d736a2f3a2d925c0d183454ad4e646",
-      "rows": 276
+      "path": "AIRTABLE/snapshots/2026-12-14/clean/sc_eps-2026-12-14.csv",
+      "sha256": "11c52fa4b988e4fd71994c8ece8e7319b95773416265a29cbe930d3f32dc4922",
+      "rows": 282
     },
     "songbooks": {
-      "path": "AIRTABLE/snapshots/2026-11-20/clean/songbooks-2026-11-20.csv",
-      "sha256": "51e55701cdea67368dbb67e4bfe495c912cd29748369c1aad0492ddb804e3430",
+      "path": "AIRTABLE/snapshots/2026-12-14/clean/songbooks-2026-12-14.csv",
+      "sha256": "5baa279d3cb55b5bc2596de7515b9b5eac4ca833358638b29f03b51a0b6de90f",
       "rows": 46
     },
     "sc_playlists": {
-      "path": "AIRTABLE/snapshots/2026-11-20/clean/sc_playlists-2026-11-20.csv",
-      "sha256": "0fc944099292bca4d0ebe629252ac41e609faeedb424c2ab7a6538056ec60dd9",
+      "path": "AIRTABLE/snapshots/2026-12-14/clean/sc_playlists-2026-12-14.csv",
+      "sha256": "a503d38393cfa69967f5db2d0e97151b6de262a9eba5566a19a31adeffa1db37",
       "rows": 62
     },
     "sutras": {
-      "path": "AIRTABLE/snapshots/2026-11-20/clean/sutras-2026-11-20.csv",
+      "path": "AIRTABLE/snapshots/2026-12-14/clean/sutras-2026-12-14.csv",
       "sha256": "839517a74a8990cc9039819b2071621faf36901a2a71f86769a5e24c01a82e1a",
       "rows": 8
     },
     "muses": {
-      "path": "AIRTABLE/snapshots/2026-11-20/clean/muses-2026-11-20.csv",
-      "sha256": "448bde9febf73ae206714613c7310f1b713ffb6ed8156ec6b2c260e70ef0da66",
-      "rows": 199
+      "path": "AIRTABLE/snapshots/2026-12-14/clean/muses-2026-12-14.csv",
+      "sha256": "8be898fd910065dfe9ca541ff6d236cc8d6e1fc47eef8cb9c2789d6d7cab7424",
+      "rows": 200
     },
     "quotes": {
-      "path": "AIRTABLE/snapshots/2026-11-20/clean/quotes-2026-11-20.csv",
-      "sha256": "d3a168fd83e1f404935c6426bc551e72e5c3581ec65cbcf4102153d35c5a3fdd",
+      "path": "AIRTABLE/snapshots/2026-12-14/clean/quotes-2026-12-14.csv",
+      "sha256": "5ca98081a53f1c65400a8953ee83de1cfdf8b30f80cd398717d342e8e999ceba",
       "rows": 170
     },
     "yt_videos": {
-      "path": "AIRTABLE/snapshots/2026-11-20/clean/yt_videos-2026-11-20.csv",
-      "sha256": "f50b0d967e5c72c950717f8d32e42896ac23518ecff50771f74de706ad5f336d",
-      "rows": 527
+      "path": "AIRTABLE/snapshots/2026-12-14/clean/yt_videos-2026-12-14.csv",
+      "sha256": "b6954c199b446786b4acac56fffd664671a9eb1e831972e841a3c4dd782c9bb7",
+      "rows": 536
     },
     "yt_playlists": {
-      "path": "AIRTABLE/snapshots/2026-11-20/clean/yt_playlists-2026-11-20.csv",
+      "path": "AIRTABLE/snapshots/2026-12-14/clean/yt_playlists-2026-12-14.csv",
       "sha256": "6a214b9244430966653a77c602cec21fa2257d51e8f95434af14c307501d5f27",
       "rows": 50
     }

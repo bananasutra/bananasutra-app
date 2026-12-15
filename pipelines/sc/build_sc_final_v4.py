@@ -253,6 +253,17 @@ OUT_EP_QA           = os.path.join(OUT_DIR, 'SC-NEW-EPS-QA.csv')
 # intentionally ephemeral (removed when empty); without this file, re-scrapes
 # would lose manual fixes for tracks not yet in Airtable SC TRACKS snapshot.
 OUT_TRACK_QA_PERSIST = os.path.join(OUT_DIR, 'SC-TRACK-QA-CORRECTIONS.csv')
+# Same idea for EPs: SC-NEW-EPS-QA.csv is removed once no EP needs a lyrics_id,
+# so CORRECT_EP_LYRICS_ID / CORRECT_ep_in_app for EPs not yet imported into
+# Airtable would be lost on the next run. Entries are pruned once the EP exists
+# in the SC EPs snapshot (Airtable then owns the value).
+OUT_EP_QA_PERSIST   = os.path.join(OUT_DIR, 'SC-EP-QA-CORRECTIONS.csv')
+# Report of sutra / songbook values rewritten from LYRICS (the master record).
+OUT_LYRICS_MASTER_SYNC = os.path.join(OUT_DIR, 'SC-LYRICS-MASTER-SYNC.csv')
+# Optional curator input: draft EP descriptions (ep_url, ep_description). Used
+# ONLY when the Airtable snapshot has no ep_description for that EP, so edits
+# made in Airtable always win. Safe to leave in place after import.
+EP_DESCRIPTION_DRAFTS = os.path.join(WORK_DIR, 'ep_description_drafts.csv')
 OUT_SYNC            = os.path.join(OUT_DIR, 'SC-SYNC-REPORT.csv')
 OUT_PLAYLIST_MEMBERSHIP = os.path.join(OUT_DIR, 'SC-PLAYLIST-MEMBERSHIP.csv')
 OUT_PLAYLIST_GAPS     = os.path.join(OUT_DIR, 'SC-PLAYLIST-GAPS.csv')
@@ -1537,6 +1548,92 @@ def _write_persisted_track_corrections(path: str, qa_overrides: dict[str, dict])
 
 
 # ══════════════════════════════════════════════════════════════════════════════
+# LYRICS = MASTER for sutra + songbook
+# ══════════════════════════════════════════════════════════════════════════════
+
+def build_lyrics_songbook_map(path: str) -> dict[str, list[str]]:
+    """lyrics_id → ordered list of songbook names from the LYRICS snapshot.
+
+    Airtable exports the linked `songbook` field as comma-separated names
+    (no songbook name contains a comma), e.g. "World: FRENCHsutra,Trust: FLY (like water)".
+    """
+    out: dict[str, list[str]] = {}
+    for r in _read_csv(path)[0]:
+        lid = normalize_lid((r.get('lyrics_id') or r.get('LYRICS ID') or '').strip())
+        if not lid or lid in out:
+            continue
+        out[lid] = [p.strip() for p in (r.get('songbook') or '').split(',') if p.strip()]
+    return out
+
+
+def lyrics_master_for_cell(lid_cell: str, id_to_sutra: dict[str, str],
+                           id_to_songbooks: dict[str, list[str]]) -> tuple[str, str, str]:
+    """Sutra + songbook for an EP/track lyrics_id cell, taken from LYRICS (master).
+
+    Returns (sutra, songbook_csv, note). Empty strings when no id in the cell
+    exists in LYRICS (caller keeps its fallback). Multi-song EPs: songbooks are
+    the ordered union; sutra is the majority (first id wins ties), and `note`
+    flags a disagreement so it shows in SC-LYRICS-MASTER-SYNC.csv.
+    """
+    lids = [l for l in _lyrics_ids_from_cell(lid_cell or '') if l in id_to_sutra or l in id_to_songbooks]
+    if not lids:
+        return '', '', ''
+    sutras = [id_to_sutra[l] for l in lids if id_to_sutra.get(l)]
+    sutra, note = '', ''
+    if sutras:
+        counts = Counter(sutras)
+        top = max(counts.values())
+        sutra = next(s for s in sutras if counts[s] == top)
+        if len(counts) > 1:
+            note = 'multi-song EP with different sutras in LYRICS: ' + ', '.join(
+                f'{l}={id_to_sutra.get(l, "")}' for l in lids)
+    books: list[str] = []
+    for l in lids:
+        for b in id_to_songbooks.get(l, []):
+            if b not in books:
+                books.append(b)
+    return sutra, ','.join(books), note
+
+
+def _load_persisted_ep_corrections(path: str) -> dict[str, dict]:
+    if not os.path.exists(path):
+        return {}
+    rows, _ = _read_csv(path)
+    return {(r.get('ep_url') or '').strip(): r for r in rows if (r.get('ep_url') or '').strip()}
+
+
+def _write_persisted_ep_corrections(path: str, ep_qa_by_url: dict[str, dict],
+                                    confirmed_urls: set[str]) -> int:
+    """Keep curator EP QA values for EPs not yet in the Airtable SC EPs snapshot."""
+    rows = []
+    for url in sorted(ep_qa_by_url):
+        if not url or url in confirmed_urls:
+            continue
+        r = ep_qa_by_url[url]
+        lid = normalize_lid((r.get('CORRECT_EP_LYRICS_ID') or '').strip())
+        if ',' in (r.get('CORRECT_EP_LYRICS_ID') or ''):
+            lid = (r.get('CORRECT_EP_LYRICS_ID') or '').strip()
+        raw_in = (r.get('CORRECT_ep_in_app') or '').strip()
+        if not lid and not raw_in:
+            continue
+        rows.append({
+            'ep_url': url,
+            'CORRECT_EP_LYRICS_ID': lid,
+            'CORRECT_ep_in_app': raw_in,
+            'last_seen_ep_title': (r.get('ep_title') or r.get('last_seen_ep_title') or '').strip(),
+        })
+    headers = ['ep_url', 'CORRECT_EP_LYRICS_ID', 'CORRECT_ep_in_app', 'last_seen_ep_title']
+    if rows:
+        _write_csv(path, rows, headers)
+    elif os.path.exists(path):
+        try:
+            os.remove(path)
+        except OSError:
+            _write_csv(path, [], headers)
+    return len(rows)
+
+
+# ══════════════════════════════════════════════════════════════════════════════
 # MAIN
 # ══════════════════════════════════════════════════════════════════════════════
 
@@ -1688,6 +1785,9 @@ def main():
         build_lyrics_map(LYRICS_REF))
     print(f"  ✓ LYRICS map:        {len(title_to_id)} entries "
           f"({len(id_to_sutra)} with sutra classification)")
+    id_to_songbooks = build_lyrics_songbook_map(LYRICS_REF)
+    print(f"  ✓ LYRICS songbooks:  {sum(1 for v in id_to_songbooks.values() if v)} songs "
+          f"(LYRICS is master for sutra + songbook)")
 
     # ── Load QA overrides: persisted CORRECT_LYRICS_ID + optional SC-NEW-TRACKS-QA.csv ─
     # Any field the user edits in the QA file — extracted_genre, auto_lyrics_id, sutra,
@@ -1720,6 +1820,34 @@ def main():
                 ep_qa_by_title_norm[title.lower()] = row
         if ep_qa_rows:
             print(f"  ✓ EP QA overrides loaded: {len(ep_qa_rows)} rows from {os.path.basename(OUT_EP_QA)}")
+    ep_desc_drafts: dict[str, str] = {}
+    if os.path.exists(EP_DESCRIPTION_DRAFTS):
+        for r in _read_csv(EP_DESCRIPTION_DRAFTS)[0]:
+            u, d = (r.get('ep_url') or '').strip(), (r.get('ep_description') or '').strip()
+            if u and d:
+                ep_desc_drafts[u] = d
+        print(f"  ✓ EP description drafts: {len(ep_desc_drafts)} (fill blanks only)")
+    persisted_ep_qa = _load_persisted_ep_corrections(OUT_EP_QA_PERSIST)
+    for url, prow in persisted_ep_qa.items():
+        live = ep_qa_by_url.get(url)
+        if not live:
+            ep_qa_by_url[url] = {
+                'ep_url': url,
+                'ep_title': prow.get('last_seen_ep_title', ''),
+                'CORRECT_EP_LYRICS_ID': prow.get('CORRECT_EP_LYRICS_ID', ''),
+                'CORRECT_ep_in_app': prow.get('CORRECT_ep_in_app', ''),
+            }
+            t = (prow.get('last_seen_ep_title') or '').strip().lower()
+            if t and t not in ep_qa_by_title_norm:
+                ep_qa_by_title_norm[t] = ep_qa_by_url[url]
+        else:
+            # live QA wins, but a blank live cell must not erase a persisted value
+            for k in ('CORRECT_EP_LYRICS_ID', 'CORRECT_ep_in_app'):
+                if not (live.get(k) or '').strip() and (prow.get(k) or '').strip():
+                    live[k] = prow[k]
+    if persisted_ep_qa:
+        print(f"  ✓ Merged {len(persisted_ep_qa)} persisted EP row(s) from "
+              f"{os.path.basename(OUT_EP_QA_PERSIST)} (CORRECT_EP_LYRICS_ID / CORRECT_ep_in_app)")
 
     # ── 2. Load raw SC export ─────────────────────────────────────────────────
     print("\n[2] Loading raw SC export...")
@@ -1995,7 +2123,8 @@ def main():
                     merged_qr['match_score'] = score
                     qa_overrides[tid] = merged_qr
                 song_name = id_to_title.get(lyrics_id, '') or song_base
-                genres_std = (qr.get('extracted_genre') or qr.get('genres') or '').strip()
+                genres_std = ((qr.get('extracted_genre') or qr.get('genres') or '').strip()
+                              or extracted_genres_std)
                 # ID-primary sutra lookup: trust the (possibly corrected) lid,
                 # then fall back to QA-supplied sutra, then to title-parsed.
                 sutra_from_lyrics = id_to_sutra.get(lyrics_id, '') if lyrics_id else ''
@@ -2268,6 +2397,11 @@ def main():
         # fall back to confirmed when there are no raw tracks to aggregate
         # (orphan confirmed EPs).
         final_sutra       = sutra or conf.get('sutra', '').strip()
+        # LYRICS is the master record: the EP's own lyrics_id decides sutra and
+        # songbook. Track aggregate / Airtable value only when no id resolves.
+        m_sutra, m_books, m_note = lyrics_master_for_cell(final_lyrics_id, id_to_sutra, id_to_songbooks)
+        if m_sutra:
+            final_sutra = m_sutra
         final_genres_std  = conf.get('genres', '').strip() or genres_std
         final_genres_full = conf.get('genres_full', '').strip() or genres_full or final_genres_std
 
@@ -2307,6 +2441,11 @@ def main():
             'playlist_names_clean': ', '.join(sorted(d['playlist_names'])),
         }
         row_ep.update(_ep_curation_from_snapshot(conf))
+        if m_books:
+            row_ep['ep_songbook_title'] = m_books
+        if not (row_ep.get('ep_description') or '').strip():
+            row_ep['ep_description'] = ep_desc_drafts.get((d['ep_url'] or '').strip(), '')
+        row_ep['_master_note'] = m_note
         out_eps.append(row_ep)
 
     # ── Include confirmed EPs with no matching raw tracks ─────────────────────
@@ -2362,6 +2501,14 @@ def main():
                 'playlist_names_clean': conf_data.get('playlist_names_clean', ''),
             }
         row_orphan.update(_ep_curation_from_snapshot(conf_data))
+        o_sutra, o_books, o_note = lyrics_master_for_cell(orphan_lid, id_to_sutra, id_to_songbooks)
+        if o_sutra:
+            row_orphan['sutra'] = o_sutra
+        if o_books:
+            row_orphan['ep_songbook_title'] = o_books
+        if not (row_orphan.get('ep_description') or '').strip():
+            row_orphan['ep_description'] = ep_desc_drafts.get(_url_o, '')
+        row_orphan['_master_note'] = o_note
         out_eps.append(row_orphan)
 
     out_eps.sort(key=lambda x: x['ep_title'].lower())
@@ -2397,6 +2544,11 @@ def main():
             print(f"      · {ep.get('created_at', '')}  {(ep.get('ep_title') or '')[:72]}")
         if len(scrape_only_eps) > 10:
             print(f"      ... and {len(scrape_only_eps) - 10} more")
+
+    n_ep_persist = _write_persisted_ep_corrections(
+        OUT_EP_QA_PERSIST, ep_qa_by_url, set(confirmed_eps_by_url))
+    if n_ep_persist:
+        print(f"  ✓ {os.path.basename(OUT_EP_QA_PERSIST)}  ({n_ep_persist} EP(s) not yet in Airtable)")
 
     orphan_eps = [ep for ep in out_eps if not _ep_lyrics_resolved(ep, id_to_title)]
     ep_qa_out = []
@@ -2609,6 +2761,35 @@ def main():
     _write_csv(OUT_EPS, out_eps, EP_HEADERS)
     _write_csv(OUT_EPS_DATED, out_eps, EP_HEADERS)
     print(f"  ✓ {os.path.basename(OUT_EPS)}  ({len(out_eps)} rows)")
+
+    # ── LYRICS-master sync report: what this import will change vs Airtable ──
+    master_rows = []
+    for t in out_tracks:
+        ref = snapshot_by_id.get(str(t.get('track_id', '')).strip())
+        if not ref:
+            continue
+        a, b = (ref.get('sutra') or '').strip(), (t.get('sutra') or '').strip()
+        if a != b:
+            master_rows.append({'table': 'SC TRACKS', 'key': t.get('track_id', ''),
+                                'title': t.get('track_title', ''), 'lyrics_id': t.get('lyrics_id', ''),
+                                'field': 'sutra', 'airtable_value': a, 'new_value': b, 'note': ''})
+    for ep in out_eps:
+        ref = confirmed_eps_by_url.get((ep.get('ep_url') or '').strip())
+        note = ep.get('_master_note', '')
+        for field in ('sutra', 'ep_songbook_title'):
+            a = (ref.get(field) or '').strip() if ref else ''
+            b = (ep.get(field) or '').strip()
+            if ref is None and not note:
+                continue
+            if a != b or (note and field == 'sutra'):
+                master_rows.append({'table': 'SC EPs', 'key': ep.get('ep_url', ''),
+                                    'title': ep.get('ep_title', ''), 'lyrics_id': ep.get('lyrics_id', ''),
+                                    'field': field, 'airtable_value': a, 'new_value': b,
+                                    'note': note if field == 'sutra' else ''})
+    _write_csv(OUT_LYRICS_MASTER_SYNC, master_rows,
+               ['table', 'key', 'title', 'lyrics_id', 'field', 'airtable_value', 'new_value', 'note'])
+    print(f"  ✓ {os.path.basename(OUT_LYRICS_MASTER_SYNC)}  ({len(master_rows)} sutra/songbook "
+          f"value(s) realigned to LYRICS vs current Airtable)")
     print(f"    + dated copy: {os.path.basename(OUT_EPS_DATED)}")
 
     _write_csv(OUT_PLAYLISTS, out_playlists, PL_HEADERS)

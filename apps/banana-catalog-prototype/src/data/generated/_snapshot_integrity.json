@@ -1,16 +1,16 @@
 {
-  "snapshot_date": "2026-11-20",
+  "snapshot_date": "2026-12-14",
   "rows": {
-    "lyrics": 437,
-    "sc_tracks": 886,
-    "sc_eps": 276
+    "lyrics": 438,
+    "sc_tracks": 899,
+    "sc_eps": 282
   },
   "light_shadow_values": {
-    "SHADOW": 202,
+    "SHADOW": 203,
     "LIGHT": 235
   },
   "errors": [],
   "warnings": [
-    "sc_eps: non-empty genres=275, genres_full=275 (informational; app facets ignore EP genres)."
+    "sc_eps: non-empty genres=279, genres_full=279 (informational; app facets ignore EP genres)."
   ]
 }
