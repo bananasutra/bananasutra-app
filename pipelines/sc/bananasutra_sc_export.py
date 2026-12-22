@@ -47,6 +47,13 @@ except ImportError:
     import requests
     CURL_CFFI = False
 
+try:
+    from dotenv import load_dotenv
+except ImportError:
+    print("❌  python-dotenv is not installed.")
+    print("    Run:  pip3 install python-dotenv  then try again.")
+    sys.exit(1)
+
 # ── CONFIG ────────────────────────────────────────────────────────────────────
 
 SC_PROFILE_URL = "https://soundcloud.com/bananasutra"
@@ -62,24 +69,43 @@ OUTPUT_PLAYLIST_ART_API = os.path.join(_RAW_DIR, "sc_playlist_art_api.json")
 CHECKPOINT     = os.path.join(_RAW_DIR, "sc_checkpoint.json")
 
 # ── YOUR SOUNDCLOUD OAUTH TOKEN ───────────────────────────────────────────────
-# SoundCloud now requires your personal login token to fetch track listings.
-# This token is tied to your logged-in browser session.
+# SoundCloud requires your personal login token to fetch track listings.
+# It is a password-equivalent secret: NEVER paste it into this file.
 #
-# HOW TO GET IT (takes ~2 minutes):
+# It is read from SC_OAUTH_TOKEN, either:
+#   - exported in the shell environment (this wins if both are set), or
+#   - in pipelines/sc/.env, which git ignores (template: .env.example).
+#
+# HOW TO GET IT:
 #   1. Open soundcloud.com in Chrome — make sure you're logged in
 #   2. Press Cmd+Option+I  →  click the "Network" tab
 #   3. Type  api-v2  in the filter box
 #   4. Refresh the page (Cmd+R) — requests will appear in the list
-#   5. Click any request in the list
-#   6. In the right panel, scroll to "Request Headers"
-#   7. Find the line:  authorization: OAuth 2-XXXXXX-XXXXXXXXXX-XXXX...
-#   8. Copy everything AFTER "OAuth " (the long alphanumeric string)
-#   9. Paste it between the quotes below
+#   5. Click a request, then scroll to "Request Headers"
+#   6. Find the line:  Authorization: OAuth <token>
+#      (some requests don't carry it — try another one)
+#   7. Copy everything AFTER "OAuth " into pipelines/sc/.env:
+#          SC_OAUTH_TOKEN=<token>
 #
-# The token is valid for weeks. If the script starts getting 401 errors
-# later, just grab a fresh one using the same steps.
+# As of Dec 2026 the token lasts 24 hours, so expect to refresh it before
+# each scrape. An expired token shows up as 401 errors.
 #
-SC_OAUTH_TOKEN = "2-310438-1415890611-FsDNuLBOgfRTh"
+_ENV_FILE = os.path.join(_SCRIPT_DIR, ".env")
+load_dotenv(_ENV_FILE)
+SC_OAUTH_TOKEN = os.getenv("SC_OAUTH_TOKEN", "").strip()
+
+
+def require_oauth_token():
+    """Stop with a clear error if no token is configured. There is no fallback."""
+    if SC_OAUTH_TOKEN:
+        return
+    print("\n❌  SC_OAUTH_TOKEN is not set.")
+    print(f"    Add it to {_ENV_FILE}")
+    print("    (copy .env.example to .env, then fill in SC_OAUTH_TOKEN=...)")
+    print("    See the CONFIG section of bananasutra_sc_export.py for how to")
+    print("    copy the token from Chrome DevTools.")
+    sys.exit(1)
+
 
 # Throttling: pause between every API call
 CALL_DELAY     = 1.2   # seconds — conservative but safe
@@ -294,8 +320,10 @@ def api_get(url, client_id, attempt=0):
 
         if r.status_code == 401:
             raise RuntimeError(
-                "Got 401 Unauthorized — client_id may have expired. "
-                "Delete sc_checkpoint.json and re-run to get a fresh one."
+                "Got 401 Unauthorized — SC_OAUTH_TOKEN has probably expired "
+                "(it lasts 24 hours). Put a fresh one in pipelines/sc/.env and "
+                "re-run. If a fresh token still gets 401, client_id may have "
+                "expired: delete sc_checkpoint.json and re-run."
             )
 
         r.raise_for_status()
@@ -984,16 +1012,8 @@ def main():
     print(f"  {datetime.now().strftime('%Y-%m-%d  %H:%M')}")
     print("=" * 60)
 
+    require_oauth_token()
     load_chrome_cookies()
-
-    if not SC_OAUTH_TOKEN:
-        print("\n❌  SC_OAUTH_TOKEN is not set.")
-        print("    Open bananasutra_sc_export.py in a text editor,")
-        print("    find the SC_OAUTH_TOKEN line near the top, and")
-        print("    paste your token between the quotes.")
-        print("\n    See the instructions in the CONFIG section for")
-        print("    how to copy the token from Chrome DevTools.")
-        sys.exit(1)
 
     checkpoint  = load_checkpoint()
     client_id   = None
