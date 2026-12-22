@@ -14,7 +14,7 @@ pipelines/sc/
 ├── README.md                     (this file)
 ├── bananasutra_sc_export.py      CORE step 1 — scrape SoundCloud
 ├── build_sc_final_v4.py          CORE step 2 — reconcile + publish
-├── .env.example                  template for .env (your token; never committed)
+├── .env.example                  template for .env (optional token override)
 ├── raw/                          scraper outputs (inputs to build script)
 ├── outputs/                      final Airtable-import CSVs + QA reports
 │   └── archive/<YYYY-MM-DD>/     dated historical copies
@@ -25,18 +25,18 @@ pipelines/sc/
 
 ```bash
 pip install requests rapidfuzz python-dateutil python-dotenv curl-cffi browser-cookie3
-cp .env.example .env
-# Fill in SC_OAUTH_TOKEN in .env
 ```
 
-The scraper reads `SC_OAUTH_TOKEN` from the shell environment or from
-`pipelines/sc/.env` (the environment wins if both are set). If it is missing,
-the script stops with an error; there is no fallback. The steps for copying the
-token from Chrome DevTools are in the CONFIG section of
-`bananasutra_sc_export.py`.
+Stay logged in to soundcloud.com in Chrome: the scraper reads the live token
+from Chrome's cookies and keeps it in memory only. If it finds no token, it
+stops with an error.
 
-As of December 2026 the token lasts 24 hours, so expect to refresh it before
-each scrape. A 401 usually means it has expired.
+**Manual override (only if reading from Chrome fails):** copy `.env.example` to
+`.env` and fill in `SC_OAUTH_TOKEN`. The steps for copying it from Chrome
+DevTools are in the CONFIG section of `bananasutra_sc_export.py`. The shell
+environment wins over `.env`, and `.env` wins over Chrome. As of December 2026
+a token lasts 24 hours, so empty or delete `.env` afterwards: a stale token
+there blocks the live one and causes 401s.
 
 **The token gives access to your SoundCloud account. This repo is public: never
 put the token in a `.py` file, a commit, or a chat.** `.env` is gitignored. If a
@@ -118,5 +118,5 @@ produces three Airtable CSVs instead of two, and the EP table carries its
 own `lyrics_id` link because EPs are treated as first-class curated objects.
 
 The SC scraper uses an OAuth token instead of an API key and is
-rate-limit-friendly by default. Like the YT pipeline, it reads its secret from
-a local `.env` file.
+rate-limit-friendly by default. It reads the token from your logged-in Chrome,
+with a local `.env` file as an optional override.

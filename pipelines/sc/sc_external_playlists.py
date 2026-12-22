@@ -296,8 +296,6 @@ def main():
         print("Specify --sample N (validation run) or --all (full run). Exiting.")
         sys.exit(1)
 
-    base.require_oauth_token()
-
     if not os.path.exists(TRACKS_CSV):
         print(f"Missing {TRACKS_CSV} — run build_sc_final_v4.py first.")
         sys.exit(1)
@@ -318,6 +316,7 @@ def main():
 
     print("\n[Step 1] Getting client_id...")
     base.load_chrome_cookies()
+    base.require_oauth_token()
     client_id, app_version = base.get_client_id()
 
     playlist_cache = {}

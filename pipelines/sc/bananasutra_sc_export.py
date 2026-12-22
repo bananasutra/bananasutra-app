@@ -36,6 +36,7 @@ import re
 import os
 import shutil
 import sys
+import urllib.parse
 from datetime import datetime, date
 
 from sc_sndcdn_artwork import sndcdn_artwork_sm_lg
@@ -72,11 +73,20 @@ CHECKPOINT     = os.path.join(_RAW_DIR, "sc_checkpoint.json")
 # SoundCloud requires your personal login token to fetch track listings.
 # It is a password-equivalent secret: NEVER paste it into this file.
 #
-# It is read from SC_OAUTH_TOKEN, either:
-#   - exported in the shell environment (this wins if both are set), or
-#   - in pipelines/sc/.env, which git ignores (template: .env.example).
+# Normally there is nothing to do: stay logged in to soundcloud.com in Chrome
+# and the script reads the live token from Chrome's cookies, in memory only.
 #
-# HOW TO GET IT:
+# Where the token comes from, first match wins:
+#   1. SC_OAUTH_TOKEN exported in the shell environment
+#   2. SC_OAUTH_TOKEN in pipelines/sc/.env (git ignores it; see .env.example)
+#   3. the oauth_token cookie of your logged-in Chrome
+# If none is found, the script stops. No token is ever stored in the code.
+#
+# As of Dec 2026 a token lasts 24 hours. A token left in .env therefore goes
+# stale and BLOCKS the live Chrome one: keep .env absent or empty unless
+# reading from Chrome fails.
+#
+# MANUAL OVERRIDE (only if reading from Chrome fails):
 #   1. Open soundcloud.com in Chrome — make sure you're logged in
 #   2. Press Cmd+Option+I  →  click the "Network" tab
 #   3. Type  api-v2  in the filter box
@@ -87,24 +97,31 @@ CHECKPOINT     = os.path.join(_RAW_DIR, "sc_checkpoint.json")
 #   7. Copy everything AFTER "OAuth " into pipelines/sc/.env:
 #          SC_OAUTH_TOKEN=<token>
 #
-# As of Dec 2026 the token lasts 24 hours, so expect to refresh it before
-# each scrape. An expired token shows up as 401 errors.
-#
 _ENV_FILE = os.path.join(_SCRIPT_DIR, ".env")
-load_dotenv(_ENV_FILE)
+_TOKEN_IN_SHELL = bool(os.getenv("SC_OAUTH_TOKEN", "").strip())
+load_dotenv(_ENV_FILE, override=not _TOKEN_IN_SHELL)
 SC_OAUTH_TOKEN = os.getenv("SC_OAUTH_TOKEN", "").strip()
+_CHROME_OAUTH_TOKEN = ""   # filled in by load_chrome_cookies()
 
 
 def require_oauth_token():
-    """Stop with a clear error if no token is configured. There is no fallback."""
+    """
+    Put the OAuth token on SESSION, or stop with a clear error if there is none.
+    Call after load_chrome_cookies(). Prints the source, never the token.
+    """
     if SC_OAUTH_TOKEN:
-        return
-    print("\n❌  SC_OAUTH_TOKEN is not set.")
-    print(f"    Add it to {_ENV_FILE}")
-    print("    (copy .env.example to .env, then fill in SC_OAUTH_TOKEN=...)")
-    print("    See the CONFIG section of bananasutra_sc_export.py for how to")
-    print("    copy the token from Chrome DevTools.")
-    sys.exit(1)
+        token  = SC_OAUTH_TOKEN
+        source = "the shell environment" if _TOKEN_IN_SHELL else _ENV_FILE
+    elif _CHROME_OAUTH_TOKEN:
+        token, source = _CHROME_OAUTH_TOKEN, "Chrome (logged-in session)"
+    else:
+        print("\n❌  No SoundCloud token found.")
+        print("    Log in to soundcloud.com in Chrome, then re-run.")
+        print(f"    If that doesn't work, set SC_OAUTH_TOKEN in {_ENV_FILE}")
+        print("    (steps in the CONFIG section of bananasutra_sc_export.py).")
+        sys.exit(1)
+    SESSION.headers["Authorization"] = f"OAuth {token}"
+    print(f"  ✓ SoundCloud token: from {source}")
 
 
 # Throttling: pause between every API call
@@ -143,8 +160,7 @@ else:
     SESSION = requests.Session()
 
 SESSION.headers.update(HEADERS)
-if SC_OAUTH_TOKEN:
-    SESSION.headers["Authorization"] = f"OAuth {SC_OAUTH_TOKEN}"
+# The Authorization header is added by require_oauth_token().
 
 # ── STEP 1a: LOAD CHROME COOKIES ─────────────────────────────────────────────
 
@@ -154,13 +170,26 @@ def load_chrome_cookies():
     Since you're already logged into SC in Chrome, this gives the script
     the same session cookies Chrome uses — bypassing SC's bot detection.
     Chrome does NOT need to be closed.
+
+    Also remembers the oauth_token cookie for require_oauth_token().
     """
+    global _CHROME_OAUTH_TOKEN
     try:
         import browser_cookie3
         print("  Loading SoundCloud cookies from Chrome...")
-        cookies = browser_cookie3.chrome(domain_name=".soundcloud.com")
+        cookies = [
+            c for c in browser_cookie3.chrome(domain_name="soundcloud.com")
+            if ("." + c.domain.lstrip(".")).endswith(".soundcloud.com")
+        ]
+        # Chrome can hold more than one oauth_token cookie: use the newest.
+        tokens = [c for c in cookies if c.name == "oauth_token" and c.value]
+        if tokens:
+            newest = max(tokens, key=lambda c: c.expires or 0)
+            _CHROME_OAUTH_TOKEN = urllib.parse.unquote(newest.value).strip('"')
         count = 0
         for c in cookies:
+            if ".soundcloud.com" not in c.domain:
+                continue
             SESSION.cookies.set(c.name, c.value, domain=c.domain, path=getattr(c, "path", "/"))
             count += 1
         if count > 0:
@@ -320,10 +349,11 @@ def api_get(url, client_id, attempt=0):
 
         if r.status_code == 401:
             raise RuntimeError(
-                "Got 401 Unauthorized — SC_OAUTH_TOKEN has probably expired "
-                "(it lasts 24 hours). Put a fresh one in pipelines/sc/.env and "
-                "re-run. If a fresh token still gets 401, client_id may have "
-                "expired: delete sc_checkpoint.json and re-run."
+                "Got 401 Unauthorized — the SoundCloud token has probably expired "
+                "(it lasts 24 hours). Empty pipelines/sc/.env if it holds a "
+                "token, reload soundcloud.com in Chrome while logged in, and "
+                "re-run. If that still gets 401, client_id may have expired: "
+                "delete sc_checkpoint.json and re-run."
             )
 
         r.raise_for_status()
@@ -1012,8 +1042,8 @@ def main():
     print(f"  {datetime.now().strftime('%Y-%m-%d  %H:%M')}")
     print("=" * 60)
 
-    require_oauth_token()
     load_chrome_cookies()
+    require_oauth_token()
 
     checkpoint  = load_checkpoint()
     client_id   = None
