@@ -517,6 +517,14 @@ HEADER_MAP: dict[str, dict[str, str]] = {
         "vid_delta_sec": "vid_delta_sec",
         "vid_title": "vid_title",
         "vid_song_urls": "vid_song_urls",
+        # Suno source take for this SC track (nice-to-have; filled by periodic
+        # Claude matching runs, never required by the SC/QA pipeline)
+        "suno_url": "suno_url",
+        "Suno URL": "suno_url",
+        "suno_title": "suno_title",
+        "Suno title": "suno_title",
+        "suno_match": "suno_match",
+        "Suno match": "suno_match",
     },
     # SC EPs — `lyrics_title` is now a real column (for human review in
     # Airtable). Linked-record columns (e.g. `SC TRACKs`) reappear whenever

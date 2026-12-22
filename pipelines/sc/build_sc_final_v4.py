@@ -1066,6 +1066,16 @@ TRACK_VIDEO_PASSTHROUGH = (
     "vid_song_urls",
 )
 
+# Optional Suno source take per track (filled in Airtable by periodic
+# "match Suno" runs, never by the scrape). Same passthrough as vid_*.
+TRACK_SUNO_PASSTHROUGH = (
+    "suno_url",
+    "suno_title",
+    "suno_match",
+)
+
+TRACK_SNAPSHOT_PASSTHROUGH = TRACK_VIDEO_PASSTHROUGH + TRACK_SUNO_PASSTHROUGH
+
 
 def _track_video_from_snapshot(ref: dict | None) -> dict[str, str]:
     """Duration-match columns written by tools/enrich_airtable_media.py.
@@ -1074,7 +1084,7 @@ def _track_video_from_snapshot(ref: dict | None) -> dict[str, str]:
     snapshot so the next AT-TRACKS import does not blank them.
     """
     src = ref or {}
-    return {key: (src.get(key) or "").strip() for key in TRACK_VIDEO_PASSTHROUGH}
+    return {key: (src.get(key) or "").strip() for key in TRACK_SNAPSHOT_PASSTHROUGH}
 
 
 def _parse_ep_track_number(raw: str) -> int | None:
@@ -1956,7 +1966,7 @@ def main():
         'created_at', 'bpm', 'artwork_url', 'artwork_lg_url', 'waveform_url',
         'soundcloud_genre', 'tags', 'description', 'license', 'track_type',
         'purchase_url', 'download_url', 'track_id', 'lyrics_id',
-        *TRACK_VIDEO_PASSTHROUGH,
+        *TRACK_SNAPSHOT_PASSTHROUGH,
     ]
 
     for r in raw_rows:
