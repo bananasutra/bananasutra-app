@@ -1,0 +1,42 @@
+AIRTABLE SNAPSHOT CLEANING REPORT — 2026-12-22
+======================================================================
+
+Per-file summary of invisible-character normalization.
+Columns not listed had no modifications.
+
+── SUTRAs-2026-12-22.csv → sutras-2026-12-22.csv (8 rows)
+    (no cell modifications)
+
+── SONGBOOKs-2026-12-22.csv → songbooks-2026-12-22.csv (46 rows)
+    (no cell modifications)
+
+── MUSEs-2026-12-22.csv → muses-2026-12-22.csv (200 rows)
+    (no cell modifications)
+
+── QUOTEs-2026-12-22.csv → quotes-2026-12-22.csv (170 rows)
+    (no cell modifications)
+
+── SONGS (Lyrics)-2026-12-22.csv → lyrics-2026-12-22.csv (440 rows)
+    lyrics                               LINE-SEP×43
+    lyrics_extract                       LINE-SEP×9
+    song_muse_quote                      NBSP×29
+    lyrics_notes                         NBSP×4
+    desc_sc                              NBSP×18
+
+── YTplaylists-2026-12-22.csv → yt_playlists-2026-12-22.csv (50 rows)
+    (no cell modifications)
+
+── YTvideos-2026-12-22.csv → yt_videos-2026-12-22.csv (537 rows)
+    description                          ZWSP×30, NBSP×30
+
+── SC TRACKs-2026-12-22.csv → sc_tracks-2026-12-22.csv (900 rows)
+    description                          NBSP×232, LINE-SEP×2995, ZWSP×9
+
+── SC EPs-2026-12-22.csv → sc_eps-2026-12-22.csv (284 rows)
+    (no cell modifications)
+
+── SC Playlists-2026-12-22.csv → sc_playlists-2026-12-22.csv (62 rows)
+    (no cell modifications)
+
+── 301 REDIRECTS-2026-12-22.csv → 301_redirects-2026-12-22.csv (15 rows)
+    (no cell modifications)

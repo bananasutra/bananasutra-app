@@ -2,7 +2,7 @@
   "sutra": [
     {
       "value": "BLOWsutra",
-      "count": 97
+      "count": 99
     },
     {
       "value": "KNOWsutra",
@@ -14,7 +14,7 @@
     },
     {
       "value": "QUACKsutra",
-      "count": 60
+      "count": 58
     },
     {
       "value": "SHOWsutra",
@@ -22,7 +22,7 @@
     },
     {
       "value": "FLOWsutra",
-      "count": 37
+      "count": 39
     },
     {
       "value": "GLOWsutra",
@@ -36,11 +36,11 @@
   "light_shadow": [
     {
       "value": "LIGHT",
-      "count": 225
+      "count": 226
     },
     {
       "value": "SHADOW",
-      "count": 192
+      "count": 193
     }
   ],
   "topic": [
@@ -70,11 +70,11 @@
     },
     {
       "value": "PEACE",
-      "count": 34
+      "count": 35
     },
     {
       "value": "EGO",
-      "count": 27
+      "count": 28
     },
     {
       "value": "RELIGION",
@@ -100,7 +100,7 @@
     },
     {
       "value": "beFAIR",
-      "count": 27
+      "count": 28
     },
     {
       "value": "beGRATEFUL",
@@ -115,6 +115,10 @@
       "count": 24
     },
     {
+      "value": "beWONDROUS",
+      "count": 23
+    },
+    {
       "value": "beYOU",
       "count": 23
     },
@@ -124,10 +128,6 @@
     },
     {
       "value": "beKIND",
-      "count": 22
-    },
-    {
-      "value": "beWONDROUS",
       "count": 22
     },
     {
@@ -154,7 +154,7 @@
   "written_year": [
     {
       "value": "2025",
-      "count": 219
+      "count": 221
     },
     {
       "value": "2024",
@@ -394,7 +394,7 @@
   "lang": [
     {
       "value": "EN",
-      "count": 389
+      "count": 391
     },
     {
       "value": "FR",
