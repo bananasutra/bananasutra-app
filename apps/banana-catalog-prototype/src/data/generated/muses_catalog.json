@@ -540,6 +540,26 @@
     "song_count": 5
   },
   {
+    "muse": "Anne Carson",
+    "first_name": "Anne",
+    "last_name": "Carson",
+    "muse_id": "M-202",
+    "gender_pronoun": "She",
+    "type_category": "Poet,Essayist",
+    "country": "CA",
+    "era": "Contemporary",
+    "birth_year": "1950",
+    "death_year": "",
+    "famous_works": "Eros the Bittersweet , The Beauty of the Husband, Men if Off Hours",
+    "core_sutra": "",
+    "secondary_sutras": "",
+    "themes": "",
+    "notes": "",
+    "quote_excerpt": "",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Anne_Carson",
+    "song_count": 0
+  },
+  {
     "muse": "Rachel Carson",
     "first_name": "Rachel",
     "last_name": "Carson",
@@ -2277,7 +2297,7 @@
     "notes": "Inspired the track 'Gladys in Sonderland'.",
     "quote_excerpt": "\"Humility is not thinking less of yourself, it’s thinking of yourself less.\"",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Lewis_Carroll",
-    "song_count": 1
+    "song_count": 0
   },
   {
     "muse": "Ada Limón",

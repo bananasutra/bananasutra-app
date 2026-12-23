@@ -56,6 +56,11 @@ export const CATALOG_REDIRECT_ENTRIES = [
     "reason": "song rename"
   },
   {
+    "from": "/songs/the-grazed-duck-luck",
+    "to": "/songs/the-luck-of-the-duck",
+    "reason": "Song rename"
+  },
+  {
     "from": "/songs/the-seven-sutras-of-banana",
     "to": "/songs/seven-sutras-gone-banana/",
     "reason": "L-383 rename"
