@@ -316,6 +316,7 @@ def main():
 
     print("\n[Step 1] Getting client_id...")
     base.load_chrome_cookies()
+    base.require_oauth_token()
     client_id, app_version = base.get_client_id()
 
     playlist_cache = {}
