@@ -1,7 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildLatestDrops } from "./library-latest-drops.ts";
+import { buildLatestDrops } from "./library-latest-drops";
 
 type JsonRecord = Record<string, unknown>;
 

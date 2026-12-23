@@ -5,7 +5,7 @@ import {
   buildLatestDrops,
   pickLatestUniqueVideos,
   type VideoRecord,
-} from "./library-latest-drops.ts";
+} from "./library-latest-drops";
 
 test("pickLatestUniqueVideos dedupes by slug and keeps newest date", () => {
   const videos: Record<string, VideoRecord[]> = {
