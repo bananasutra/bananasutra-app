@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { facetCountsFromTracks } from './facetCountsFromTracks'
-import { trackMatchesFilters } from './filterTracks'
+import { sortTrackCatalog, trackMatchesFilters } from './filterTracks'
 import type { TrackCatalogItem } from './types'
 import { emptyTracksFilterState } from './types'
 import { readTracksBrowseFromSearch, serializeTracksBrowseQuery } from './urlState'
@@ -73,4 +73,18 @@ test('tracks URL state round-trips light_shadow', () => {
   const qs = serializeTracksBrowseQuery(filters, '', 1, undefined, 'likes')
   const parsed = readTracksBrowseFromSearch(`?${qs}`)
   assert.deepEqual([...parsed.filters.light_shadow], ['SHADOW'])
+})
+
+test('newest sort uses the track upload date, not the song date a later volume bumped', () => {
+  const oldVol1 = makeTrack({
+    track_id: 't-old',
+    created_at: '2026-04-08T08:58:00',
+    song_published_at: '2026-12-26T22:46:00',
+  })
+  const newer = makeTrack({
+    track_id: 't-new',
+    created_at: '2026-12-08T06:25:00',
+    song_published_at: '2026-12-08T06:25:00',
+  })
+  assert.deepEqual(sortTrackCatalog([oldVol1, newer], 'newest').map((t) => t.track_id), ['t-new', 't-old'])
 })

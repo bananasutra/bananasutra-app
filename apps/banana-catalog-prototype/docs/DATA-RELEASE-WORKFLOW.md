@@ -52,6 +52,7 @@ Runs, in order:
 2. `apps/banana-catalog-prototype/scripts/build_artifacts.py` → `src/data/generated/*`
 3. `bbb-api` `build:library` → `bbb-api/src/library-data.ts`
 4. Slug and genre audits
+5. `bbb-api` `typecheck` (the same check Deploy BBB API runs; if it fails, don't push, or Bertrand won't deploy)
 
 Optional local verification:
 
