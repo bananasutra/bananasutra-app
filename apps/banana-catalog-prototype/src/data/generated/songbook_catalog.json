@@ -18,12 +18,12 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-f66ByNzPT9uoPEaI-NO5RcQ-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/knowsura-naked-truth",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-f66ByNzPT9uoPEaI-NO5RcQ-t500x500.jpg",
-    "playlist_total_plays": 30484,
-    "playlist_total_likes": 484,
+    "playlist_total_plays": 30629,
+    "playlist_total_likes": 486,
     "playlist_track_count": 24,
     "playlist_duration_total": "1:25:35",
-    "song_count": 22,
-    "songs_with_in_app_playback": 12,
+    "song_count": 20,
+    "songs_with_in_app_playback": 10,
     "member_lyrics_ids": [
       "L-186",
       "L-238",
@@ -35,14 +35,12 @@
       "L-160",
       "L-271",
       "L-293",
-      "L-22",
       "L-106",
       "L-371",
       "L-12",
       "L-421",
       "L-292",
       "L-230",
-      "L-164",
       "L-299",
       "L-93",
       "L-13",
@@ -59,7 +57,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 276,
+        "aggregate_play_count": 282,
         "aggregate_like_count": 5
       },
       {
@@ -111,7 +109,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 23140,
+        "aggregate_play_count": 23153,
         "aggregate_like_count": 233
       },
       {
@@ -124,7 +122,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1258,
+        "aggregate_play_count": 1259,
         "aggregate_like_count": 8
       },
       {
@@ -137,7 +135,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 12667,
+        "aggregate_play_count": 12722,
         "aggregate_like_count": 219
       },
       {
@@ -176,21 +174,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 689,
+        "aggregate_play_count": 690,
         "aggregate_like_count": 11
-      },
-      {
-        "lyrics_id": "L-22",
-        "lyrics_title": "Banana Alleluia",
-        "url_slug": "banana-alleluia",
-        "summary_short": "In a world gone bananas, wondering might be the most revolutionary thing you do.",
-        "cover_image_url": "https://i1.sndcdn.com/artworks-ygtp0Bp5Ccu1zSfd-ysCUOA-t500x500.png",
-        "has_in_app_playback": true,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": true,
-        "has_youtube_embed": true,
-        "aggregate_play_count": 884,
-        "aggregate_like_count": 16
       },
       {
         "lyrics_id": "L-106",
@@ -202,8 +187,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 755,
-        "aggregate_like_count": 14
+        "aggregate_play_count": 757,
+        "aggregate_like_count": 15
       },
       {
         "lyrics_id": "L-371",
@@ -267,21 +252,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1452,
+        "aggregate_play_count": 1453,
         "aggregate_like_count": 9
-      },
-      {
-        "lyrics_id": "L-164",
-        "lyrics_title": "New Normalcy (Planet Earth to Higher Grounds)",
-        "url_slug": "new-normalcy-planet-earth-to-higher-grounds",
-        "summary_short": "Planet Earth to Higher Grounds. What have we done now? Beautiful things don’t ask for attention...",
-        "cover_image_url": "https://i1.sndcdn.com/artworks-ud5KKsf2ftHwkxwZ-emOxEw-t500x500.jpg",
-        "has_in_app_playback": true,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": true,
-        "has_youtube_embed": true,
-        "aggregate_play_count": 1321,
-        "aggregate_like_count": 13
       },
       {
         "lyrics_id": "L-299",
@@ -306,7 +278,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 4673,
+        "aggregate_play_count": 4678,
         "aggregate_like_count": 46
       },
       {
@@ -356,11 +328,11 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-oJ9Fh72QQzfgiRgF-mSFydg-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/knowsutra-bertrand-mon-cheri",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-oJ9Fh72QQzfgiRgF-mSFydg-t500x500.jpg",
-    "playlist_total_plays": 29778,
+    "playlist_total_plays": 29837,
     "playlist_total_likes": 379,
     "playlist_track_count": 18,
     "playlist_duration_total": "1:02:55",
-    "song_count": 10,
+    "song_count": 11,
     "songs_with_in_app_playback": 8,
     "member_lyrics_ids": [
       "L-272",
@@ -372,6 +344,7 @@
       "L-244",
       "L-393",
       "L-199",
+      "L-357",
       "L-450"
     ],
     "member_songs": [
@@ -385,7 +358,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 4688,
+        "aggregate_play_count": 4717,
         "aggregate_like_count": 59
       },
       {
@@ -398,7 +371,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 10474,
+        "aggregate_play_count": 10529,
         "aggregate_like_count": 132
       },
       {
@@ -411,8 +384,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 10963,
-        "aggregate_like_count": 98
+        "aggregate_play_count": 11001,
+        "aggregate_like_count": 99
       },
       {
         "lyrics_id": "L-116",
@@ -424,7 +397,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 22724,
+        "aggregate_play_count": 22747,
         "aggregate_like_count": 274
       },
       {
@@ -437,7 +410,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 8605,
+        "aggregate_play_count": 8621,
         "aggregate_like_count": 78
       },
       {
@@ -463,7 +436,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1015,
+        "aggregate_play_count": 1016,
         "aggregate_like_count": 14
       },
       {
@@ -476,7 +449,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 3275,
+        "aggregate_play_count": 3277,
         "aggregate_like_count": 33
       },
       {
@@ -489,8 +462,21 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 6657,
+        "aggregate_play_count": 6660,
         "aggregate_like_count": 62
+      },
+      {
+        "lyrics_id": "L-357",
+        "lyrics_title": "Who Knows What Goes On?",
+        "url_slug": "who-knows-what-goes-on",
+        "summary_short": "Snoopy and Bertrand Russell walked into a Morrissey song and asked all the questions nobody wants to answer. Do socks dream of shoes? Does the moon write haikus? Who knows what goes on?",
+        "cover_image_url": "https://i.ytimg.com/vi/ei8zoY2BEF8/maxresdefault.jpg",
+        "has_in_app_playback": false,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": true,
+        "has_youtube_embed": true,
+        "aggregate_play_count": 0,
+        "aggregate_like_count": 0
       },
       {
         "lyrics_id": "L-450",
@@ -526,11 +512,11 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-ZPm3MIrvf9zymSnp-CfTzsw-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/knowsutra-but-t-why",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-ZPm3MIrvf9zymSnp-CfTzsw-t500x500.jpg",
-    "playlist_total_plays": 20049,
+    "playlist_total_plays": 20056,
     "playlist_total_likes": 201,
     "playlist_track_count": 23,
     "playlist_duration_total": "1:17:20",
-    "song_count": 9,
+    "song_count": 8,
     "songs_with_in_app_playback": 5,
     "member_lyrics_ids": [
       "L-451",
@@ -540,8 +526,7 @@
       "L-124",
       "L-218",
       "L-171",
-      "L-94",
-      "L-355"
+      "L-94"
     ],
     "member_songs": [
       {
@@ -567,7 +552,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 28444,
+        "aggregate_play_count": 28557,
         "aggregate_like_count": 279
       },
       {
@@ -580,7 +565,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3521,
+        "aggregate_play_count": 3550,
         "aggregate_like_count": 11
       },
       {
@@ -619,7 +604,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1432,
+        "aggregate_play_count": 1434,
         "aggregate_like_count": 20
       },
       {
@@ -647,19 +632,6 @@
         "has_youtube_embed": true,
         "aggregate_play_count": 0,
         "aggregate_like_count": 0
-      },
-      {
-        "lyrics_id": "L-355",
-        "lyrics_title": "Why Are Kids Allowed To Die? (Why War?)",
-        "url_slug": "why-are-kids-allowed-to-die-why-war",
-        "summary_short": "Nobody asks why. Nobody dares. Kids still die for greed, for pride. And the questions outlast the history.",
-        "cover_image_url": "https://i1.sndcdn.com/artworks-G6KTvCCSI5Q3MN9y-Hvwwrw-t500x500.jpg",
-        "has_in_app_playback": false,
-        "has_sc_catalog_listen": true,
-        "has_youtube_video": true,
-        "has_youtube_embed": true,
-        "aggregate_play_count": 0,
-        "aggregate_like_count": 0
       }
     ]
   },
@@ -682,8 +654,8 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-4w582El0x5oIrs8P-HzEPOQ-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/knowsutra-peace-not-war",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-4w582El0x5oIrs8P-HzEPOQ-t500x500.jpg",
-    "playlist_total_plays": 53776,
-    "playlist_total_likes": 597,
+    "playlist_total_plays": 53881,
+    "playlist_total_likes": 598,
     "playlist_track_count": 41,
     "playlist_duration_total": "2:26:02",
     "song_count": 25,
@@ -705,11 +677,11 @@
       "L-42",
       "L-340",
       "L-27",
-      "L-357",
       "L-7",
       "L-71",
       "L-194",
       "L-353",
+      "L-355",
       "L-389",
       "L-108",
       "L-306",
@@ -752,7 +724,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3202,
+        "aggregate_play_count": 3257,
         "aggregate_like_count": 28
       },
       {
@@ -765,7 +737,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 9338,
+        "aggregate_play_count": 9351,
         "aggregate_like_count": 117
       },
       {
@@ -778,7 +750,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 7139,
+        "aggregate_play_count": 7141,
         "aggregate_like_count": 51
       },
       {
@@ -791,7 +763,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 5138,
+        "aggregate_play_count": 5149,
         "aggregate_like_count": 76
       },
       {
@@ -804,7 +776,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3923,
+        "aggregate_play_count": 3925,
         "aggregate_like_count": 32
       },
       {
@@ -817,7 +789,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 8535,
+        "aggregate_play_count": 8538,
         "aggregate_like_count": 78
       },
       {
@@ -830,8 +802,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 8473,
-        "aggregate_like_count": 152
+        "aggregate_play_count": 8546,
+        "aggregate_like_count": 153
       },
       {
         "lyrics_id": "L-3",
@@ -843,7 +815,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 23944,
+        "aggregate_play_count": 23960,
         "aggregate_like_count": 201
       },
       {
@@ -856,7 +828,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 12034,
+        "aggregate_play_count": 12045,
         "aggregate_like_count": 145
       },
       {
@@ -895,7 +867,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1103,
+        "aggregate_play_count": 1108,
         "aggregate_like_count": 21
       },
       {
@@ -923,19 +895,6 @@
         "has_youtube_embed": false,
         "aggregate_play_count": 1875,
         "aggregate_like_count": 18
-      },
-      {
-        "lyrics_id": "L-357",
-        "lyrics_title": "Who Knows What Goes On?",
-        "url_slug": "who-knows-what-goes-on",
-        "summary_short": "Snoopy and Bertrand Russell walked into a Morrissey song and asked all the questions nobody wants to answer. Do socks dream of shoes? Does the moon write haikus? Who knows what goes on?",
-        "cover_image_url": "https://i.ytimg.com/vi/ei8zoY2BEF8/maxresdefault.jpg",
-        "has_in_app_playback": false,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": true,
-        "has_youtube_embed": true,
-        "aggregate_play_count": 0,
-        "aggregate_like_count": 0
       },
       {
         "lyrics_id": "L-7",
@@ -973,7 +932,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1211,
+        "aggregate_play_count": 1215,
         "aggregate_like_count": 21
       },
       {
@@ -984,6 +943,19 @@
         "cover_image_url": "https://i.ytimg.com/vi/kyp8P25k6w0/maxresdefault.jpg",
         "has_in_app_playback": false,
         "has_sc_catalog_listen": false,
+        "has_youtube_video": true,
+        "has_youtube_embed": true,
+        "aggregate_play_count": 0,
+        "aggregate_like_count": 0
+      },
+      {
+        "lyrics_id": "L-355",
+        "lyrics_title": "Why Are Kids Allowed To Die? (Why War?)",
+        "url_slug": "why-are-kids-allowed-to-die-why-war",
+        "summary_short": "Nobody asks why. Nobody dares. Kids still die for greed, for pride. And the questions outlast the history.",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-G6KTvCCSI5Q3MN9y-Hvwwrw-t500x500.jpg",
+        "has_in_app_playback": false,
+        "has_sc_catalog_listen": true,
         "has_youtube_video": true,
         "has_youtube_embed": true,
         "aggregate_play_count": 0,
@@ -1062,12 +1034,12 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-UVBWmXWPLc9H0Ov3-HwlYIg-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/glowsutra-poet-ry",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-UVBWmXWPLc9H0Ov3-HwlYIg-t500x500.jpg",
-    "playlist_total_plays": 17182,
+    "playlist_total_plays": 17228,
     "playlist_total_likes": 201,
     "playlist_track_count": 21,
     "playlist_duration_total": "1:08:53",
-    "song_count": 14,
-    "songs_with_in_app_playback": 11,
+    "song_count": 15,
+    "songs_with_in_app_playback": 12,
     "member_lyrics_ids": [
       "L-191",
       "L-163",
@@ -1075,6 +1047,7 @@
       "L-21",
       "L-190",
       "L-20",
+      "L-290",
       "L-189",
       "L-133",
       "L-51",
@@ -1095,8 +1068,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 17278,
-        "aggregate_like_count": 162
+        "aggregate_play_count": 17377,
+        "aggregate_like_count": 161
       },
       {
         "lyrics_id": "L-163",
@@ -1121,8 +1094,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 17163,
-        "aggregate_like_count": 186
+        "aggregate_play_count": 17191,
+        "aggregate_like_count": 185
       },
       {
         "lyrics_id": "L-21",
@@ -1134,7 +1107,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 784,
+        "aggregate_play_count": 787,
         "aggregate_like_count": 14
       },
       {
@@ -1147,7 +1120,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 3894,
+        "aggregate_play_count": 3903,
         "aggregate_like_count": 46
       },
       {
@@ -1164,6 +1137,19 @@
         "aggregate_like_count": 0
       },
       {
+        "lyrics_id": "L-290",
+        "lyrics_title": "What the Mirror Said (Reste Lucide)",
+        "url_slug": "what-the-mirror-said-reste-lucide",
+        "summary_short": "Un hommage à Lucille Clifton — en français. T'es un feu, un fleuve, une immensité. Reste lucide.",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-VQkWPBpI3EhvPQjd-JaXiYg-t500x500.png",
+        "has_in_app_playback": true,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": false,
+        "has_youtube_embed": false,
+        "aggregate_play_count": 388,
+        "aggregate_like_count": 7
+      },
+      {
         "lyrics_id": "L-189",
         "lyrics_title": "Poetry Matters",
         "url_slug": "poetry-matters",
@@ -1173,7 +1159,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 2891,
+        "aggregate_play_count": 2898,
         "aggregate_like_count": 31
       },
       {
@@ -1186,8 +1172,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 1576,
-        "aggregate_like_count": 19
+        "aggregate_play_count": 1881,
+        "aggregate_like_count": 22
       },
       {
         "lyrics_id": "L-51",
@@ -1199,7 +1185,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 3885,
+        "aggregate_play_count": 3887,
         "aggregate_like_count": 38
       },
       {
@@ -1212,7 +1198,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 375,
+        "aggregate_play_count": 377,
         "aggregate_like_count": 3
       },
       {
@@ -1238,7 +1224,7 @@
         "has_sc_catalog_listen": true,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 351,
+        "aggregate_play_count": 356,
         "aggregate_like_count": 7
       },
       {
@@ -1251,7 +1237,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 4857,
+        "aggregate_play_count": 4866,
         "aggregate_like_count": 51
       },
       {
@@ -1288,7 +1274,7 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-57vIPCGJ4OIaDUaa-UFslNg-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/glowsutra-rainbows-in-my",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-57vIPCGJ4OIaDUaa-UFslNg-t500x500.jpg",
-    "playlist_total_plays": 21284,
+    "playlist_total_plays": 21326,
     "playlist_total_likes": 252,
     "playlist_track_count": 16,
     "playlist_duration_total": "0:49:31",
@@ -1323,7 +1309,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 5058,
+        "aggregate_play_count": 5070,
         "aggregate_like_count": 59
       },
       {
@@ -1336,7 +1322,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 16730,
+        "aggregate_play_count": 16747,
         "aggregate_like_count": 188
       },
       {
@@ -1349,7 +1335,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 9073,
+        "aggregate_play_count": 9077,
         "aggregate_like_count": 81
       },
       {
@@ -1362,7 +1348,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 1919,
+        "aggregate_play_count": 1923,
         "aggregate_like_count": 22
       },
       {
@@ -1542,8 +1528,8 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/bluessutra-best-of",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-cIB0NEtml8oty1Vy-wRu1Gw-t500x500.jpg",
-    "playlist_total_plays": 70089,
-    "playlist_total_likes": 790,
+    "playlist_total_plays": 70188,
+    "playlist_total_likes": 791,
     "playlist_track_count": 56,
     "playlist_duration_total": "3:17:17",
     "song_count": 0,
@@ -1570,7 +1556,7 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-Y8QjM6vfVoY5XyEi-axwodQ-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/bowsutra-thank-dogs",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-Y8QjM6vfVoY5XyEi-axwodQ-t500x500.jpg",
-    "playlist_total_plays": 2301,
+    "playlist_total_plays": 2303,
     "playlist_total_likes": 31,
     "playlist_track_count": 10,
     "playlist_duration_total": "0:34:33",
@@ -1642,7 +1628,7 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-pJs7anXy4aAFCFrv-isxj5A-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/bowsutra-death-is-nothing",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-pJs7anXy4aAFCFrv-isxj5A-t500x500.jpg",
-    "playlist_total_plays": 7182,
+    "playlist_total_plays": 7195,
     "playlist_total_likes": 80,
     "playlist_track_count": 11,
     "playlist_duration_total": "0:33:37",
@@ -1680,8 +1666,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 906,
-        "aggregate_like_count": 10
+        "aggregate_play_count": 1207,
+        "aggregate_like_count": 14
       },
       {
         "lyrics_id": "L-173",
@@ -1693,7 +1679,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 7757,
+        "aggregate_play_count": 7762,
         "aggregate_like_count": 75
       },
       {
@@ -1706,7 +1692,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 863,
+        "aggregate_play_count": 871,
         "aggregate_like_count": 15
       },
       {
@@ -1732,7 +1718,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 1047,
+        "aggregate_play_count": 1048,
         "aggregate_like_count": 13
       }
     ]
@@ -1756,8 +1742,8 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/singlesutra",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-nKFxkPd7COBnHZAF-fy7sYw-t500x500.jpg",
-    "playlist_total_plays": 28924,
-    "playlist_total_likes": 388,
+    "playlist_total_plays": 29102,
+    "playlist_total_likes": 390,
     "playlist_track_count": 47,
     "playlist_duration_total": "2:23:09",
     "song_count": 0,
@@ -1784,8 +1770,8 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/burlesquesutra-best-of",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-n4WmFJexVLsKUShK-WpEC4A-t500x500.jpg",
-    "playlist_total_plays": 85418,
-    "playlist_total_likes": 856,
+    "playlist_total_plays": 85507,
+    "playlist_total_likes": 855,
     "playlist_track_count": 66,
     "playlist_duration_total": "3:43:59",
     "song_count": 0,
@@ -1812,8 +1798,8 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/compassion-matters",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-2fxGqFeCWyzlqHNC-yZk7NA-t500x500.jpg",
-    "playlist_total_plays": 39745,
-    "playlist_total_likes": 528,
+    "playlist_total_plays": 39903,
+    "playlist_total_likes": 530,
     "playlist_track_count": 28,
     "playlist_duration_total": "1:35:57",
     "song_count": 0,
@@ -1840,12 +1826,12 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-pWOrhsGFerHV4tjv-qenNsg-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/growsutra-dare-to-care",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-pWOrhsGFerHV4tjv-qenNsg-t500x500.jpg",
-    "playlist_total_plays": 22411,
+    "playlist_total_plays": 22477,
     "playlist_total_likes": 245,
     "playlist_track_count": 25,
     "playlist_duration_total": "1:23:37",
-    "song_count": 26,
-    "songs_with_in_app_playback": 18,
+    "song_count": 25,
+    "songs_with_in_app_playback": 17,
     "member_lyrics_ids": [
       "L-283",
       "L-102",
@@ -1853,7 +1839,6 @@
       "L-193",
       "L-34",
       "L-346",
-      "L-169",
       "L-312",
       "L-263",
       "L-95",
@@ -1861,12 +1846,12 @@
       "L-420",
       "L-304",
       "L-282",
-      "L-168",
       "L-96",
       "L-46",
       "L-296",
       "L-64",
       "L-141",
+      "L-87",
       "L-179",
       "L-400",
       "L-291",
@@ -1885,8 +1870,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2417,
-        "aggregate_like_count": 52
+        "aggregate_play_count": 2454,
+        "aggregate_like_count": 51
       },
       {
         "lyrics_id": "L-102",
@@ -1898,7 +1883,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 9170,
+        "aggregate_play_count": 9205,
         "aggregate_like_count": 98
       },
       {
@@ -1911,8 +1896,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2346,
-        "aggregate_like_count": 33
+        "aggregate_play_count": 2363,
+        "aggregate_like_count": 34
       },
       {
         "lyrics_id": "L-193",
@@ -1937,7 +1922,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 16311,
+        "aggregate_play_count": 16382,
         "aggregate_like_count": 168
       },
       {
@@ -1950,21 +1935,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 17106,
+        "aggregate_play_count": 17134,
         "aggregate_like_count": 146
-      },
-      {
-        "lyrics_id": "L-169",
-        "lyrics_title": "No, I'm Not Being Political (CIRCA 2026)",
-        "url_slug": "no-i-m-not-being-political-circa-2026",
-        "summary_short": "No, I'm not being political. I'm just still awake. (Circa 2026.)",
-        "cover_image_url": "https://i1.sndcdn.com/artworks-IZ8a3FakdTggbyZU-ULxipg-t500x500.png",
-        "has_in_app_playback": true,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": true,
-        "has_youtube_embed": true,
-        "aggregate_play_count": 14746,
-        "aggregate_like_count": 143
       },
       {
         "lyrics_id": "L-312",
@@ -1976,7 +1948,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 25021,
+        "aggregate_play_count": 25054,
         "aggregate_like_count": 261
       },
       {
@@ -1989,7 +1961,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 17555,
+        "aggregate_play_count": 17569,
         "aggregate_like_count": 124
       },
       {
@@ -2002,7 +1974,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 10599,
+        "aggregate_play_count": 10608,
         "aggregate_like_count": 109
       },
       {
@@ -2041,7 +2013,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 6218,
+        "aggregate_play_count": 6249,
         "aggregate_like_count": 68
       },
       {
@@ -2054,21 +2026,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 10307,
+        "aggregate_play_count": 10319,
         "aggregate_like_count": 96
-      },
-      {
-        "lyrics_id": "L-168",
-        "lyrics_title": "No, I'm Not Being Political (CIRCA 2025)",
-        "url_slug": "no-i-m-not-being-political-circa-2025",
-        "summary_short": "No, I'm not being political. I'm just awake. (Circa 2025.)",
-        "cover_image_url": "https://i1.sndcdn.com/artworks-zz7WsK7tAEH4cMHT-fSdPcQ-t500x500.png",
-        "has_in_app_playback": true,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": true,
-        "has_youtube_embed": true,
-        "aggregate_play_count": 542,
-        "aggregate_like_count": 8
       },
       {
         "lyrics_id": "L-96",
@@ -2080,7 +2039,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1094,
+        "aggregate_play_count": 1097,
         "aggregate_like_count": 18
       },
       {
@@ -2093,7 +2052,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 528,
+        "aggregate_play_count": 529,
         "aggregate_like_count": 5
       },
       {
@@ -2134,6 +2093,19 @@
         "has_youtube_embed": true,
         "aggregate_play_count": 0,
         "aggregate_like_count": 0
+      },
+      {
+        "lyrics_id": "L-87",
+        "lyrics_title": "Genius, You See",
+        "url_slug": "genius-you-see",
+        "summary_short": "Judge a fish by its ability to climb a tree and it'll believe it's stupid forever. This one's for the kids. You're a genius. For real. (ps: Albert Einstein never said this, but(t) it's worth noting.)",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-VkDI20lCoNvB6yuu-kEiBRg-t500x500.jpg",
+        "has_in_app_playback": true,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": false,
+        "has_youtube_embed": false,
+        "aggregate_play_count": 451,
+        "aggregate_like_count": 10
       },
       {
         "lyrics_id": "L-179",
@@ -2234,7 +2206,7 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-GR9JyL5n8yqk0dDg-rUqw1g-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/growsutra-god-etc",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-GR9JyL5n8yqk0dDg-rUqw1g-t500x500.jpg",
-    "playlist_total_plays": 27418,
+    "playlist_total_plays": 27463,
     "playlist_total_likes": 313,
     "playlist_track_count": 30,
     "playlist_duration_total": "1:35:12",
@@ -2269,7 +2241,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 14122,
+        "aggregate_play_count": 14138,
         "aggregate_like_count": 151
       },
       {
@@ -2282,7 +2254,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 6645,
+        "aggregate_play_count": 6660,
         "aggregate_like_count": 95
       },
       {
@@ -2295,7 +2267,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 9510,
+        "aggregate_play_count": 9530,
         "aggregate_like_count": 85
       },
       {
@@ -2308,7 +2280,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 936,
+        "aggregate_play_count": 938,
         "aggregate_like_count": 13
       },
       {
@@ -2321,7 +2293,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3451,
+        "aggregate_play_count": 3456,
         "aggregate_like_count": 22
       },
       {
@@ -2334,7 +2306,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 4660,
+        "aggregate_play_count": 4661,
         "aggregate_like_count": 40
       },
       {
@@ -2347,7 +2319,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 7548,
+        "aggregate_play_count": 7549,
         "aggregate_like_count": 49
       },
       {
@@ -2488,13 +2460,14 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-b1Fx0OuFqdHgE7WF-fVAj1Q-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/growsutra-kind-ness",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-b1Fx0OuFqdHgE7WF-fVAj1Q-t500x500.jpg",
-    "playlist_total_plays": 16935,
-    "playlist_total_likes": 165,
+    "playlist_total_plays": 16957,
+    "playlist_total_likes": 166,
     "playlist_track_count": 24,
     "playlist_duration_total": "1:20:24",
-    "song_count": 20,
-    "songs_with_in_app_playback": 16,
+    "song_count": 18,
+    "songs_with_in_app_playback": 14,
     "member_lyrics_ids": [
+      "L-204",
       "L-327",
       "L-426",
       "L-338",
@@ -2503,7 +2476,6 @@
       "L-132",
       "L-307",
       "L-170",
-      "L-290",
       "L-300",
       "L-119",
       "L-273",
@@ -2512,11 +2484,22 @@
       "L-9",
       "L-126",
       "L-125",
-      "L-87",
-      "L-204",
       "L-408"
     ],
     "member_songs": [
+      {
+        "lyrics_id": "L-204",
+        "lyrics_title": "Real Winners Dance",
+        "url_slug": "real-winners-dance",
+        "summary_short": "Real winners dance in the rain...",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-hTlGnNRBbKbrjrxX-USZ2vw-t500x500.jpg",
+        "has_in_app_playback": false,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": false,
+        "has_youtube_embed": false,
+        "aggregate_play_count": 0,
+        "aggregate_like_count": 0
+      },
       {
         "lyrics_id": "L-327",
         "lyrics_title": "Love from the Future (The Hesse Song)",
@@ -2527,7 +2510,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1072,
+        "aggregate_play_count": 1098,
         "aggregate_like_count": 17
       },
       {
@@ -2540,8 +2523,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 15559,
-        "aggregate_like_count": 189
+        "aggregate_play_count": 15626,
+        "aggregate_like_count": 192
       },
       {
         "lyrics_id": "L-338",
@@ -2553,7 +2536,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 440,
+        "aggregate_play_count": 445,
         "aggregate_like_count": 5
       },
       {
@@ -2566,7 +2549,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2095,
+        "aggregate_play_count": 2100,
         "aggregate_like_count": 23
       },
       {
@@ -2579,7 +2562,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 4781,
+        "aggregate_play_count": 4785,
         "aggregate_like_count": 58
       },
       {
@@ -2592,7 +2575,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 5662,
+        "aggregate_play_count": 5672,
         "aggregate_like_count": 44
       },
       {
@@ -2605,8 +2588,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 352,
-        "aggregate_like_count": 5
+        "aggregate_play_count": 355,
+        "aggregate_like_count": 6
       },
       {
         "lyrics_id": "L-170",
@@ -2622,19 +2605,6 @@
         "aggregate_like_count": 2
       },
       {
-        "lyrics_id": "L-290",
-        "lyrics_title": "What the Mirror Said (Reste Lucide)",
-        "url_slug": "what-the-mirror-said-reste-lucide",
-        "summary_short": "Un hommage à Lucille Clifton — en français. T'es un feu, un fleuve, une immensité. Reste lucide.",
-        "cover_image_url": "https://i1.sndcdn.com/artworks-VQkWPBpI3EhvPQjd-JaXiYg-t500x500.png",
-        "has_in_app_playback": true,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": false,
-        "has_youtube_embed": false,
-        "aggregate_play_count": 383,
-        "aggregate_like_count": 7
-      },
-      {
         "lyrics_id": "L-300",
         "lyrics_title": "Who Knows Where How Happiness Truly Grows",
         "url_slug": "who-knows-where-how-happiness-truly-grows",
@@ -2644,7 +2614,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 268,
+        "aggregate_play_count": 270,
         "aggregate_like_count": 5
       },
       {
@@ -2657,7 +2627,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 1871,
+        "aggregate_play_count": 1876,
         "aggregate_like_count": 17
       },
       {
@@ -2670,7 +2640,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2190,
+        "aggregate_play_count": 2195,
         "aggregate_like_count": 21
       },
       {
@@ -2683,7 +2653,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 2383,
+        "aggregate_play_count": 2384,
         "aggregate_like_count": 28
       },
       {
@@ -2696,7 +2666,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3248,
+        "aggregate_play_count": 3252,
         "aggregate_like_count": 22
       },
       {
@@ -2739,32 +2709,6 @@
         "aggregate_like_count": 0
       },
       {
-        "lyrics_id": "L-87",
-        "lyrics_title": "Genius, You See",
-        "url_slug": "genius-you-see",
-        "summary_short": "Judge a fish by its ability to climb a tree and it'll believe it's stupid forever. This one's for the kids. You're a genius. For real. (ps: Albert Einstein never said this, but(t) it's worth noting.)",
-        "cover_image_url": "https://i1.sndcdn.com/artworks-VkDI20lCoNvB6yuu-kEiBRg-t500x500.jpg",
-        "has_in_app_playback": true,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": false,
-        "has_youtube_embed": false,
-        "aggregate_play_count": 449,
-        "aggregate_like_count": 10
-      },
-      {
-        "lyrics_id": "L-204",
-        "lyrics_title": "Real Winners Dance",
-        "url_slug": "real-winners-dance",
-        "summary_short": "Real winners dance in the rain...",
-        "cover_image_url": "",
-        "has_in_app_playback": false,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": false,
-        "has_youtube_embed": false,
-        "aggregate_play_count": 0,
-        "aggregate_like_count": 0
-      },
-      {
         "lyrics_id": "L-408",
         "lyrics_title": "Let Me Tell You About Heartache",
         "url_slug": "let-me-tell-you-about-heartache",
@@ -2798,7 +2742,7 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/dubsutra-best-of",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-0sxByuCQtf1zSYMt-w8bhvA-t500x500.jpg",
-    "playlist_total_plays": 166965,
+    "playlist_total_plays": 167416,
     "playlist_total_likes": 1773,
     "playlist_track_count": 103,
     "playlist_duration_total": "5:43:18",
@@ -2826,7 +2770,7 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/folksutra-best-of",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-CV0ODQOztCTXkFAF-1T2ODw-t500x500.jpg",
-    "playlist_total_plays": 46781,
+    "playlist_total_plays": 46829,
     "playlist_total_likes": 463,
     "playlist_track_count": 50,
     "playlist_duration_total": "2:39:47",
@@ -2854,8 +2798,8 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/hidden-peels",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-q37xEnqpYSi9JjNM-xhFyxw-t500x500.jpg",
-    "playlist_total_plays": 39807,
-    "playlist_total_likes": 614,
+    "playlist_total_plays": 40159,
+    "playlist_total_likes": 616,
     "playlist_track_count": 84,
     "playlist_duration_total": "4:34:02",
     "song_count": 0,
@@ -2882,8 +2826,8 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/indiesutra-best-of",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-o2drYEuUiIonduAx-8tLPrg-t500x500.jpg",
-    "playlist_total_plays": 109595,
-    "playlist_total_likes": 1021,
+    "playlist_total_plays": 109769,
+    "playlist_total_likes": 1022,
     "playlist_track_count": 69,
     "playlist_duration_total": "4:16:37",
     "song_count": 0,
@@ -2910,8 +2854,8 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/jazzsutra-best-of",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-cAdyXVEMk1Mz51KL-IBblxw-t500x500.jpg",
-    "playlist_total_plays": 122028,
-    "playlist_total_likes": 1311,
+    "playlist_total_plays": 122196,
+    "playlist_total_likes": 1312,
     "playlist_track_count": 84,
     "playlist_duration_total": "4:41:56",
     "song_count": 0,
@@ -2938,8 +2882,8 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/lofisutra-best-of",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-XV1yrYzFlhLY4GGz-vazYKA-t500x500.jpg",
-    "playlist_total_plays": 140848,
-    "playlist_total_likes": 1305,
+    "playlist_total_plays": 141047,
+    "playlist_total_likes": 1303,
     "playlist_track_count": 76,
     "playlist_duration_total": "3:57:48",
     "song_count": 0,
@@ -2966,8 +2910,8 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/mantrasutra-best-of",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-HoSD40eIsX92F6ug-iEu1fg-t500x500.jpg",
-    "playlist_total_plays": 16906,
-    "playlist_total_likes": 210,
+    "playlist_total_plays": 16979,
+    "playlist_total_likes": 211,
     "playlist_track_count": 26,
     "playlist_duration_total": "1:29:08",
     "song_count": 0,
@@ -2994,8 +2938,8 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/patriarchy-playlist",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-nUyzVM6HogxmHHhp-lb5c0g-t500x500.jpg",
-    "playlist_total_plays": 31000,
-    "playlist_total_likes": 394,
+    "playlist_total_plays": 31124,
+    "playlist_total_likes": 396,
     "playlist_track_count": 21,
     "playlist_duration_total": "1:09:22",
     "song_count": 0,
@@ -3022,12 +2966,12 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-GXTKcXAuyMmSbOsd-dz5iYQ-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/showsutra-shades-of-fools",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-GXTKcXAuyMmSbOsd-dz5iYQ-t500x500.jpg",
-    "playlist_total_plays": 6791,
-    "playlist_total_likes": 79,
+    "playlist_total_plays": 6815,
+    "playlist_total_likes": 80,
     "playlist_track_count": 11,
     "playlist_duration_total": "0:35:11",
-    "song_count": 21,
-    "songs_with_in_app_playback": 7,
+    "song_count": 22,
+    "songs_with_in_app_playback": 8,
     "member_lyrics_ids": [
       "L-32",
       "L-454",
@@ -3038,6 +2982,7 @@
       "L-92",
       "L-104",
       "L-432",
+      "L-146",
       "L-75",
       "L-248",
       "L-229",
@@ -3062,8 +3007,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 715,
-        "aggregate_like_count": 24
+        "aggregate_play_count": 732,
+        "aggregate_like_count": 23
       },
       {
         "lyrics_id": "L-454",
@@ -3075,7 +3020,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 211,
+        "aggregate_play_count": 227,
         "aggregate_like_count": 8
       },
       {
@@ -3088,8 +3033,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 7170,
-        "aggregate_like_count": 72
+        "aggregate_play_count": 7271,
+        "aggregate_like_count": 71
       },
       {
         "lyrics_id": "L-187",
@@ -3101,7 +3046,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 13722,
+        "aggregate_play_count": 13735,
         "aggregate_like_count": 110
       },
       {
@@ -3127,8 +3072,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 27815,
-        "aggregate_like_count": 318
+        "aggregate_play_count": 28167,
+        "aggregate_like_count": 320
       },
       {
         "lyrics_id": "L-92",
@@ -3170,6 +3115,19 @@
         "aggregate_like_count": 0
       },
       {
+        "lyrics_id": "L-146",
+        "lyrics_title": "Blessed Be The Dogs (SHOWsutra Edition)",
+        "url_slug": "blessed-be-the-dogs-showsutra-edition",
+        "summary_short": "Running free, running wild, loyal to the end. Like a dog in the sky.",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-kAEVcohylwIZch0q-ThHu4Q-t500x500.png",
+        "has_in_app_playback": true,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": true,
+        "has_youtube_embed": true,
+        "aggregate_play_count": 957,
+        "aggregate_like_count": 14
+      },
+      {
         "lyrics_id": "L-75",
         "lyrics_title": "F-BOMB",
         "url_slug": "f-bomb-dub",
@@ -3205,7 +3163,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 1184,
+        "aggregate_play_count": 1193,
         "aggregate_like_count": 29
       },
       {
@@ -3346,16 +3304,17 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-zvxXEnN1nhEehvpK-ABzMFA-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/showsutra-b-j-is-for-banana",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-zvxXEnN1nhEehvpK-ABzMFA-t500x500.jpg",
-    "playlist_total_plays": 7337,
+    "playlist_total_plays": 7358,
     "playlist_total_likes": 80,
     "playlist_track_count": 10,
     "playlist_duration_total": "0:32:37",
-    "song_count": 10,
-    "songs_with_in_app_playback": 4,
+    "song_count": 11,
+    "songs_with_in_app_playback": 5,
     "member_lyrics_ids": [
       "L-383",
       "L-360",
       "L-148",
+      "L-22",
       "L-213",
       "L-364",
       "L-378",
@@ -3375,7 +3334,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 9397,
+        "aggregate_play_count": 9426,
         "aggregate_like_count": 90
       },
       {
@@ -3403,6 +3362,19 @@
         "has_youtube_embed": true,
         "aggregate_play_count": 0,
         "aggregate_like_count": 0
+      },
+      {
+        "lyrics_id": "L-22",
+        "lyrics_title": "Banana Alleluia",
+        "url_slug": "banana-alleluia",
+        "summary_short": "In a world gone bananas, wondering might be the most revolutionary thing you do.",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-ygtp0Bp5Ccu1zSfd-ysCUOA-t500x500.png",
+        "has_in_app_playback": true,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": true,
+        "has_youtube_embed": true,
+        "aggregate_play_count": 887,
+        "aggregate_like_count": 16
       },
       {
         "lyrics_id": "L-213",
@@ -3516,12 +3488,12 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-SjuzUkSUCZpiPoz4-LnprBQ-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/showsutra-fanana-club",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-SjuzUkSUCZpiPoz4-LnprBQ-t500x500.jpg",
-    "playlist_total_plays": 15534,
+    "playlist_total_plays": 15573,
     "playlist_total_likes": 185,
     "playlist_track_count": 24,
     "playlist_duration_total": "1:20:41",
-    "song_count": 24,
-    "songs_with_in_app_playback": 10,
+    "song_count": 23,
+    "songs_with_in_app_playback": 9,
     "member_lyrics_ids": [
       "L-37",
       "L-323",
@@ -3535,7 +3507,6 @@
       "L-49",
       "L-99",
       "L-339",
-      "L-146",
       "L-382",
       "L-1",
       "L-65",
@@ -3559,7 +3530,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3034,
+        "aggregate_play_count": 3038,
         "aggregate_like_count": 33
       },
       {
@@ -3611,7 +3582,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 3077,
+        "aggregate_play_count": 3078,
         "aggregate_like_count": 27
       },
       {
@@ -3624,7 +3595,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 9946,
+        "aggregate_play_count": 9960,
         "aggregate_like_count": 100
       },
       {
@@ -3637,7 +3608,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2330,
+        "aggregate_play_count": 2335,
         "aggregate_like_count": 23
       },
       {
@@ -3650,7 +3621,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 6147,
+        "aggregate_play_count": 6169,
         "aggregate_like_count": 61
       },
       {
@@ -3676,7 +3647,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 4177,
+        "aggregate_play_count": 4180,
         "aggregate_like_count": 29
       },
       {
@@ -3706,19 +3677,6 @@
         "aggregate_like_count": 0
       },
       {
-        "lyrics_id": "L-146",
-        "lyrics_title": "Blessed Be The Dogs (SHOWsutra Edition)",
-        "url_slug": "blessed-be-the-dogs-showsutra-edition",
-        "summary_short": "Running free, running wild, loyal to the end. Like a dog in the sky.",
-        "cover_image_url": "https://i1.sndcdn.com/artworks-kAEVcohylwIZch0q-ThHu4Q-t500x500.png",
-        "has_in_app_playback": true,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": true,
-        "has_youtube_embed": true,
-        "aggregate_play_count": 953,
-        "aggregate_like_count": 14
-      },
-      {
         "lyrics_id": "L-382",
         "lyrics_title": "Skanking Pickles",
         "url_slug": "skanking-pickles",
@@ -3741,7 +3699,7 @@
         "has_sc_catalog_listen": true,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 354,
+        "aggregate_play_count": 357,
         "aggregate_like_count": 8
       },
       {
@@ -3882,11 +3840,11 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-o0qz0ucmBMzsR5UL-eS6HrA-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/quacksutra-duck-shady",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-o0qz0ucmBMzsR5UL-eS6HrA-t500x500.jpg",
-    "playlist_total_plays": 14175,
+    "playlist_total_plays": 14206,
     "playlist_total_likes": 146,
     "playlist_track_count": 32,
     "playlist_duration_total": "1:43:53",
-    "song_count": 39,
+    "song_count": 38,
     "songs_with_in_app_playback": 16,
     "member_lyrics_ids": [
       "L-415",
@@ -3894,7 +3852,6 @@
       "L-413",
       "L-375",
       "L-428",
-      "L-329",
       "L-302",
       "L-117",
       "L-330",
@@ -3953,7 +3910,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3423,
+        "aggregate_play_count": 3445,
         "aggregate_like_count": 18
       },
       {
@@ -3966,7 +3923,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2031,
+        "aggregate_play_count": 2034,
         "aggregate_like_count": 20
       },
       {
@@ -3979,7 +3936,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 1521,
+        "aggregate_play_count": 1525,
         "aggregate_like_count": 13
       },
       {
@@ -3992,21 +3949,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1854,
+        "aggregate_play_count": 1882,
         "aggregate_like_count": 17
-      },
-      {
-        "lyrics_id": "L-329",
-        "lyrics_title": "Ignoramus Divine",
-        "url_slug": "ignoramus-divine",
-        "summary_short": "Step right up. Watch the clown crown himself king of the corrupt. Ignoramus Divine: a title, a verdict, and one hell of a rap sheet.",
-        "cover_image_url": "https://i.ytimg.com/vi/XQwk7HYumoc/maxresdefault.jpg",
-        "has_in_app_playback": false,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": true,
-        "has_youtube_embed": true,
-        "aggregate_play_count": 0,
-        "aggregate_like_count": 0
       },
       {
         "lyrics_id": "L-302",
@@ -4018,7 +3962,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1525,
+        "aggregate_play_count": 1527,
         "aggregate_like_count": 20
       },
       {
@@ -4031,7 +3975,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1749,
+        "aggregate_play_count": 1753,
         "aggregate_like_count": 28
       },
       {
@@ -4083,7 +4027,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1459,
+        "aggregate_play_count": 1464,
         "aggregate_like_count": 22
       },
       {
@@ -4122,7 +4066,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 6854,
+        "aggregate_play_count": 6858,
         "aggregate_like_count": 62
       },
       {
@@ -4148,7 +4092,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 793,
+        "aggregate_play_count": 800,
         "aggregate_like_count": 10
       },
       {
@@ -4200,7 +4144,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 639,
+        "aggregate_play_count": 643,
         "aggregate_like_count": 5
       },
       {
@@ -4239,7 +4183,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1034,
+        "aggregate_play_count": 1037,
         "aggregate_like_count": 16
       },
       {
@@ -4252,7 +4196,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 877,
+        "aggregate_play_count": 880,
         "aggregate_like_count": 4
       },
       {
@@ -4291,7 +4235,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2896,
+        "aggregate_play_count": 2898,
         "aggregate_like_count": 27
       },
       {
@@ -4458,13 +4402,14 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-JWP4i7BJc28GfvPW-mmFU9Q-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/quacksutra-fotus-circus",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-JWP4i7BJc28GfvPW-mmFU9Q-t500x500.jpg",
-    "playlist_total_plays": 10312,
+    "playlist_total_plays": 10320,
     "playlist_total_likes": 85,
     "playlist_track_count": 17,
     "playlist_duration_total": "0:52:25",
-    "song_count": 13,
-    "songs_with_in_app_playback": 5,
+    "song_count": 14,
+    "songs_with_in_app_playback": 6,
     "member_lyrics_ids": [
+      "L-329",
       "L-435",
       "L-333",
       "L-381",
@@ -4481,6 +4426,19 @@
     ],
     "member_songs": [
       {
+        "lyrics_id": "L-329",
+        "lyrics_title": "Ignoramus Divine",
+        "url_slug": "ignoramus-divine",
+        "summary_short": "Step right up. Watch the clown crown himself king of the corrupt. Ignoramus Divine: a title, a verdict, and one hell of a rap sheet.",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-AQyILYZpgHSVn1PU-p0qx5w-t500x500.jpg",
+        "has_in_app_playback": false,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": true,
+        "has_youtube_embed": true,
+        "aggregate_play_count": 0,
+        "aggregate_like_count": 0
+      },
+      {
         "lyrics_id": "L-435",
         "lyrics_title": "Baloney Brain",
         "url_slug": "baloney-brain",
@@ -4490,8 +4448,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 190,
-        "aggregate_like_count": 6
+        "aggregate_play_count": 200,
+        "aggregate_like_count": 5
       },
       {
         "lyrics_id": "L-333",
@@ -4499,12 +4457,12 @@
         "url_slug": "felon-nation",
         "summary_short": "Is it hopeless? Is it gone? Where the duck did hope go? A song asking the question nobody wants to answer.",
         "cover_image_url": "https://i1.sndcdn.com/artworks-uZ2qo9IjacDY6LoZ-u8jO2g-t500x500.jpg",
-        "has_in_app_playback": false,
+        "has_in_app_playback": true,
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 0,
-        "aggregate_like_count": 0
+        "aggregate_play_count": 620,
+        "aggregate_like_count": 6
       },
       {
         "lyrics_id": "L-381",
@@ -4516,7 +4474,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 310,
+        "aggregate_play_count": 311,
         "aggregate_like_count": 3
       },
       {
@@ -4529,7 +4487,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3694,
+        "aggregate_play_count": 3701,
         "aggregate_like_count": 32
       },
       {
@@ -4555,7 +4513,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1581,
+        "aggregate_play_count": 1584,
         "aggregate_like_count": 15
       },
       {
@@ -4670,7 +4628,7 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-gyBohcCG6YVAXsCO-qAFi8g-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/blowsutra-maxa-series",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-gyBohcCG6YVAXsCO-qAFi8g-t500x500.jpg",
-    "playlist_total_plays": 12491,
+    "playlist_total_plays": 12496,
     "playlist_total_likes": 111,
     "playlist_track_count": 14,
     "playlist_duration_total": "0:49:16",
@@ -4695,7 +4653,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 7230,
+        "aggregate_play_count": 7237,
         "aggregate_like_count": 39
       },
       {
@@ -4708,7 +4666,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 12195,
+        "aggregate_play_count": 12208,
         "aggregate_like_count": 94
       },
       {
@@ -4721,7 +4679,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 4011,
+        "aggregate_play_count": 4013,
         "aggregate_like_count": 24
       },
       {
@@ -4747,7 +4705,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1269,
+        "aggregate_play_count": 1270,
         "aggregate_like_count": 15
       },
       {
@@ -4784,8 +4742,8 @@
     "songbook_art_url": "",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/rocksutra-best-of",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-cm4hZJP45iEWi61f-OzQ7hA-t500x500.jpg",
-    "playlist_total_plays": 18326,
-    "playlist_total_likes": 174,
+    "playlist_total_plays": 18361,
+    "playlist_total_likes": 173,
     "playlist_track_count": 17,
     "playlist_duration_total": "0:54:29",
     "song_count": 0,
@@ -4812,18 +4770,18 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-5bVU3160At7As99u-kxcaPw-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/blowsutra-apes-gone-wrong",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-5bVU3160At7As99u-kxcaPw-t500x500.jpg",
-    "playlist_total_plays": 20983,
+    "playlist_total_plays": 21006,
     "playlist_total_likes": 219,
     "playlist_track_count": 30,
     "playlist_duration_total": "1:40:40",
-    "song_count": 23,
-    "songs_with_in_app_playback": 11,
+    "song_count": 26,
+    "songs_with_in_app_playback": 15,
     "member_lyrics_ids": [
+      "L-90",
       "L-53",
-      "L-460",
       "L-391",
       "L-216",
-      "L-90",
+      "L-169",
       "L-134",
       "L-417",
       "L-332",
@@ -4833,17 +4791,33 @@
       "L-115",
       "L-159",
       "L-113",
+      "L-168",
       "L-174",
+      "L-157",
       "L-270",
       "L-448",
       "L-418",
       "L-447",
+      "L-164",
       "L-52",
       "L-136",
       "L-137",
       "L-135"
     ],
     "member_songs": [
+      {
+        "lyrics_id": "L-90",
+        "lyrics_title": "Grifters",
+        "url_slug": "grifters",
+        "summary_short": "One question that won’t let go: are you a grifter or a gifter?",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-hEActf0Sye2XcR8F-7GGnIA-t500x500.jpg",
+        "has_in_app_playback": true,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": true,
+        "has_youtube_embed": true,
+        "aggregate_play_count": 4924,
+        "aggregate_like_count": 58
+      },
       {
         "lyrics_id": "L-53",
         "lyrics_title": "Criminels",
@@ -4858,19 +4832,6 @@
         "aggregate_like_count": 0
       },
       {
-        "lyrics_id": "L-460",
-        "lyrics_title": "Okay, fine + Encore",
-        "url_slug": "okay-fine-encore",
-        "summary_short": "This one is for all men who ever confused no or silence with yes, et encore...",
-        "cover_image_url": "",
-        "has_in_app_playback": false,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": false,
-        "has_youtube_embed": false,
-        "aggregate_play_count": 0,
-        "aggregate_like_count": 0
-      },
-      {
         "lyrics_id": "L-391",
         "lyrics_title": "It's Enshittification, Darling",
         "url_slug": "it-s-enshittification-darling",
@@ -4880,7 +4841,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2402,
+        "aggregate_play_count": 2404,
         "aggregate_like_count": 32
       },
       {
@@ -4893,21 +4854,21 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2594,
-        "aggregate_like_count": 36
+        "aggregate_play_count": 2630,
+        "aggregate_like_count": 37
       },
       {
-        "lyrics_id": "L-90",
-        "lyrics_title": "Grifters",
-        "url_slug": "grifters",
-        "summary_short": "One question that won’t let go: are you a grifter or a gifter?",
-        "cover_image_url": "https://i1.sndcdn.com/artworks-iPtXxjIVQyjzpElZ-rzZZyw-t500x500.png",
+        "lyrics_id": "L-169",
+        "lyrics_title": "No, I'm Not Being Political (CIRCA 2026)",
+        "url_slug": "no-i-m-not-being-political-circa-2026",
+        "summary_short": "No, I'm not being political. I'm just still awake. (Circa 2026.)",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-IZ8a3FakdTggbyZU-ULxipg-t500x500.png",
         "has_in_app_playback": true,
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 4915,
-        "aggregate_like_count": 58
+        "aggregate_play_count": 14776,
+        "aggregate_like_count": 142
       },
       {
         "lyrics_id": "L-134",
@@ -4919,7 +4880,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 8670,
+        "aggregate_play_count": 8675,
         "aggregate_like_count": 93
       },
       {
@@ -4971,7 +4932,7 @@
         "has_sc_catalog_listen": true,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 776,
+        "aggregate_play_count": 789,
         "aggregate_like_count": 11
       },
       {
@@ -4997,7 +4958,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 357,
+        "aggregate_play_count": 358,
         "aggregate_like_count": 4
       },
       {
@@ -5010,7 +4971,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3159,
+        "aggregate_play_count": 3166,
         "aggregate_like_count": 32
       },
       {
@@ -5027,6 +4988,19 @@
         "aggregate_like_count": 0
       },
       {
+        "lyrics_id": "L-168",
+        "lyrics_title": "No, I'm Not Being Political (CIRCA 2025)",
+        "url_slug": "no-i-m-not-being-political-circa-2025",
+        "summary_short": "No, I'm not being political. I'm just awake. (Circa 2025.)",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-zz7WsK7tAEH4cMHT-fSdPcQ-t500x500.png",
+        "has_in_app_playback": true,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": true,
+        "has_youtube_embed": true,
+        "aggregate_play_count": 542,
+        "aggregate_like_count": 8
+      },
+      {
         "lyrics_id": "L-174",
         "lyrics_title": "Okie Dokie (No It's Not)",
         "url_slug": "okie-dokie-no-it-s-not",
@@ -5036,8 +5010,21 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 6702,
+        "aggregate_play_count": 6703,
         "aggregate_like_count": 45
+      },
+      {
+        "lyrics_id": "L-157",
+        "lyrics_title": "Mass Media Freakshow",
+        "url_slug": "mass-media-freakshow",
+        "summary_short": "Step right in. Corporate clowns, kids chasing fame, golems lost in glitter. Terrence McKenna saw this coming. So did the duck.",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-Xranl6ikDYKoluYT-FdIOxQ-t500x500.png",
+        "has_in_app_playback": true,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": true,
+        "has_youtube_embed": true,
+        "aggregate_play_count": 1851,
+        "aggregate_like_count": 9
       },
       {
         "lyrics_id": "L-270",
@@ -5092,6 +5079,19 @@
         "aggregate_like_count": 0
       },
       {
+        "lyrics_id": "L-164",
+        "lyrics_title": "New Normalcy (Planet Earth to Higher Grounds)",
+        "url_slug": "new-normalcy-planet-earth-to-higher-grounds",
+        "summary_short": "Planet Earth to Higher Grounds. What have we done now? Beautiful things don’t ask for attention...",
+        "cover_image_url": "https://i1.sndcdn.com/artworks-ud5KKsf2ftHwkxwZ-emOxEw-t500x500.jpg",
+        "has_in_app_playback": true,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": true,
+        "has_youtube_embed": true,
+        "aggregate_play_count": 1326,
+        "aggregate_like_count": 13
+      },
+      {
         "lyrics_id": "L-52",
         "lyrics_title": "Criminals",
         "url_slug": "criminals",
@@ -5127,7 +5127,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 4004,
+        "aggregate_play_count": 4006,
         "aggregate_like_count": 52
       },
       {
@@ -5164,13 +5164,15 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-dthPPqfZhiyUkEwu-xSQQFA-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/blowsutra-censor-ed",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-dthPPqfZhiyUkEwu-xSQQFA-t500x500.jpg",
-    "playlist_total_plays": 22717,
-    "playlist_total_likes": 236,
+    "playlist_total_plays": 22740,
+    "playlist_total_likes": 237,
     "playlist_track_count": 23,
     "playlist_duration_total": "1:11:20",
-    "song_count": 13,
-    "songs_with_in_app_playback": 6,
+    "song_count": 14,
+    "songs_with_in_app_playback": 5,
     "member_lyrics_ids": [
+      "L-460",
+      "L-464",
       "L-114",
       "L-212",
       "L-101",
@@ -5178,7 +5180,6 @@
       "L-131",
       "L-445",
       "L-246",
-      "L-157",
       "L-370",
       "L-331",
       "L-235",
@@ -5186,6 +5187,32 @@
       "L-59"
     ],
     "member_songs": [
+      {
+        "lyrics_id": "L-460",
+        "lyrics_title": "Okay, fine + Encore",
+        "url_slug": "okay-fine-encore",
+        "summary_short": "This one is for all men who ever confused no or silence with yes, et encore...",
+        "cover_image_url": "",
+        "has_in_app_playback": false,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": false,
+        "has_youtube_embed": false,
+        "aggregate_play_count": 0,
+        "aggregate_like_count": 0
+      },
+      {
+        "lyrics_id": "L-464",
+        "lyrics_title": "They Grab Us (Spoken Word)",
+        "url_slug": "they-grab-us-spoken-word",
+        "summary_short": "IYKYK... #metoo",
+        "cover_image_url": "https://i.ytimg.com/vi/tt0LeHR6uJM/maxresdefault.jpg",
+        "has_in_app_playback": false,
+        "has_sc_catalog_listen": false,
+        "has_youtube_video": true,
+        "has_youtube_embed": true,
+        "aggregate_play_count": 0,
+        "aggregate_like_count": 0
+      },
       {
         "lyrics_id": "L-114",
         "lyrics_title": "If We Had But(t) The Truth",
@@ -5196,7 +5223,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 12546,
+        "aggregate_play_count": 12552,
         "aggregate_like_count": 82
       },
       {
@@ -5209,7 +5236,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 4489,
+        "aggregate_play_count": 4492,
         "aggregate_like_count": 49
       },
       {
@@ -5235,7 +5262,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 7177,
+        "aggregate_play_count": 7181,
         "aggregate_like_count": 55
       },
       {
@@ -5248,7 +5275,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 11530,
+        "aggregate_play_count": 11539,
         "aggregate_like_count": 115
       },
       {
@@ -5276,19 +5303,6 @@
         "has_youtube_embed": false,
         "aggregate_play_count": 492,
         "aggregate_like_count": 4
-      },
-      {
-        "lyrics_id": "L-157",
-        "lyrics_title": "Mass Media Freakshow",
-        "url_slug": "mass-media-freakshow",
-        "summary_short": "Step right in. Corporate clowns, kids chasing fame, golems lost in glitter. Terrence McKenna saw this coming. So did the duck.",
-        "cover_image_url": "https://i1.sndcdn.com/artworks-Xranl6ikDYKoluYT-FdIOxQ-t500x500.png",
-        "has_in_app_playback": true,
-        "has_sc_catalog_listen": false,
-        "has_youtube_video": true,
-        "has_youtube_embed": true,
-        "aggregate_play_count": 1851,
-        "aggregate_like_count": 9
       },
       {
         "lyrics_id": "L-370",
@@ -5376,7 +5390,7 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-2fgVK1GEubaAV6QP-rbKhfg-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/knowsutra-ego-gone-loco",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-2fgVK1GEubaAV6QP-rbKhfg-t500x500.jpg",
-    "playlist_total_plays": 34431,
+    "playlist_total_plays": 34461,
     "playlist_total_likes": 379,
     "playlist_track_count": 37,
     "playlist_duration_total": "2:03:06",
@@ -5435,7 +5449,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 501,
+        "aggregate_play_count": 504,
         "aggregate_like_count": 10
       },
       {
@@ -5448,7 +5462,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 7564,
+        "aggregate_play_count": 7601,
         "aggregate_like_count": 49
       },
       {
@@ -5461,7 +5475,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 718,
+        "aggregate_play_count": 721,
         "aggregate_like_count": 8
       },
       {
@@ -5474,7 +5488,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 31199,
+        "aggregate_play_count": 31235,
         "aggregate_like_count": 323
       },
       {
@@ -5500,7 +5514,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 8850,
+        "aggregate_play_count": 8856,
         "aggregate_like_count": 75
       },
       {
@@ -5513,7 +5527,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 4298,
+        "aggregate_play_count": 4302,
         "aggregate_like_count": 45
       },
       {
@@ -5552,7 +5566,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 654,
+        "aggregate_play_count": 658,
         "aggregate_like_count": 4
       },
       {
@@ -5784,7 +5798,7 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-DQz78hEwZB0tJMxO-l4I40Q-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/blowsutra-revolt-now",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-DQz78hEwZB0tJMxO-l4I40Q-t500x500.jpg",
-    "playlist_total_plays": 38099,
+    "playlist_total_plays": 38161,
     "playlist_total_likes": 438,
     "playlist_track_count": 44,
     "playlist_duration_total": "2:25:18",
@@ -5852,7 +5866,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 14703,
+        "aggregate_play_count": 14728,
         "aggregate_like_count": 140
       },
       {
@@ -5865,7 +5879,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 10773,
+        "aggregate_play_count": 10782,
         "aggregate_like_count": 93
       },
       {
@@ -5891,7 +5905,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2711,
+        "aggregate_play_count": 2715,
         "aggregate_like_count": 34
       },
       {
@@ -5904,7 +5918,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 17267,
+        "aggregate_play_count": 17281,
         "aggregate_like_count": 143
       },
       {
@@ -5917,7 +5931,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 8939,
+        "aggregate_play_count": 8959,
         "aggregate_like_count": 102
       },
       {
@@ -5930,7 +5944,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 2384,
+        "aggregate_play_count": 2390,
         "aggregate_like_count": 19
       },
       {
@@ -5943,7 +5957,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3391,
+        "aggregate_play_count": 3402,
         "aggregate_like_count": 19
       },
       {
@@ -5956,7 +5970,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2688,
+        "aggregate_play_count": 2692,
         "aggregate_like_count": 17
       },
       {
@@ -5969,7 +5983,7 @@
         "has_sc_catalog_listen": true,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 437,
+        "aggregate_play_count": 441,
         "aggregate_like_count": 5
       },
       {
@@ -5995,7 +6009,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 5826,
+        "aggregate_play_count": 5832,
         "aggregate_like_count": 66
       },
       {
@@ -6008,7 +6022,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 14071,
+        "aggregate_play_count": 14084,
         "aggregate_like_count": 140
       },
       {
@@ -6034,7 +6048,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3043,
+        "aggregate_play_count": 3048,
         "aggregate_like_count": 26
       },
       {
@@ -6047,7 +6061,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 3411,
+        "aggregate_play_count": 3419,
         "aggregate_like_count": 38
       },
       {
@@ -6073,7 +6087,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 956,
+        "aggregate_play_count": 957,
         "aggregate_like_count": 4
       },
       {
@@ -6112,7 +6126,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 350,
+        "aggregate_play_count": 352,
         "aggregate_like_count": 4
       },
       {
@@ -6125,7 +6139,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 688,
+        "aggregate_play_count": 689,
         "aggregate_like_count": 13
       },
       {
@@ -6138,7 +6152,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 2208,
+        "aggregate_play_count": 2209,
         "aggregate_like_count": 17
       },
       {
@@ -6151,7 +6165,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3152,
+        "aggregate_play_count": 3153,
         "aggregate_like_count": 29
       },
       {
@@ -6255,7 +6269,7 @@
         "has_sc_catalog_listen": true,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 1745,
+        "aggregate_play_count": 1746,
         "aggregate_like_count": 12
       },
       {
@@ -6318,7 +6332,7 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-2pHqakX9GOVp97hp-EU7MrQ-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/flowsutra-fly-like-water",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-2pHqakX9GOVp97hp-EU7MrQ-t500x500.jpg",
-    "playlist_total_plays": 19305,
+    "playlist_total_plays": 19418,
     "playlist_total_likes": 244,
     "playlist_track_count": 11,
     "playlist_duration_total": "0:33:28",
@@ -6361,7 +6375,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3486,
+        "aggregate_play_count": 3514,
         "aggregate_like_count": 63
       },
       {
@@ -6374,7 +6388,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 3299,
+        "aggregate_play_count": 3346,
         "aggregate_like_count": 72
       },
       {
@@ -6387,8 +6401,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 12615,
-        "aggregate_like_count": 129
+        "aggregate_play_count": 12685,
+        "aggregate_like_count": 130
       },
       {
         "lyrics_id": "L-369",
@@ -6400,7 +6414,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 18071,
+        "aggregate_play_count": 18108,
         "aggregate_like_count": 180
       },
       {
@@ -6413,7 +6427,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 3981,
+        "aggregate_play_count": 3986,
         "aggregate_like_count": 34
       },
       {
@@ -6465,7 +6479,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 5520,
+        "aggregate_play_count": 5525,
         "aggregate_like_count": 44
       },
       {
@@ -6504,7 +6518,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 4185,
+        "aggregate_play_count": 4203,
         "aggregate_like_count": 33
       },
       {
@@ -6569,7 +6583,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 5104,
+        "aggregate_play_count": 5108,
         "aggregate_like_count": 42
       },
       {
@@ -6595,7 +6609,7 @@
         "has_sc_catalog_listen": true,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 582,
+        "aggregate_play_count": 585,
         "aggregate_like_count": 9
       },
       {
@@ -6684,7 +6698,7 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-lcLXcYSTLwU1vVWx-8umDBA-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/flowsutra-wet-my-friend",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-lcLXcYSTLwU1vVWx-8umDBA-t500x500.jpg",
-    "playlist_total_plays": 7597,
+    "playlist_total_plays": 7630,
     "playlist_total_likes": 113,
     "playlist_track_count": 18,
     "playlist_duration_total": "1:00:23",
@@ -6718,7 +6732,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 6184,
+        "aggregate_play_count": 6190,
         "aggregate_like_count": 81
       },
       {
@@ -6731,7 +6745,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 8229,
+        "aggregate_play_count": 8247,
         "aggregate_like_count": 59
       },
       {
@@ -6809,7 +6823,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1258,
+        "aggregate_play_count": 1262,
         "aggregate_like_count": 11
       },
       {
@@ -6835,7 +6849,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1635,
+        "aggregate_play_count": 1658,
         "aggregate_like_count": 29
       },
       {
@@ -6848,8 +6862,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 1344,
-        "aggregate_like_count": 19
+        "aggregate_play_count": 1371,
+        "aggregate_like_count": 20
       },
       {
         "lyrics_id": "L-297",
@@ -6861,7 +6875,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 206,
+        "aggregate_play_count": 207,
         "aggregate_like_count": 5
       },
       {
@@ -6874,7 +6888,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 852,
+        "aggregate_play_count": 853,
         "aggregate_like_count": 19
       },
       {
@@ -6924,8 +6938,8 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-GLa538X1fUoCj8Yg-p3dNGg-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/oui-oui-pardon-my-french",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-GLa538X1fUoCj8Yg-p3dNGg-t500x500.jpg",
-    "playlist_total_plays": 35651,
-    "playlist_total_likes": 358,
+    "playlist_total_plays": 35680,
+    "playlist_total_likes": 359,
     "playlist_track_count": 33,
     "playlist_duration_total": "1:52:51",
     "song_count": 24,
@@ -6980,7 +6994,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 18071,
+        "aggregate_play_count": 18108,
         "aggregate_like_count": 180
       },
       {
@@ -7006,7 +7020,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 1919,
+        "aggregate_play_count": 1923,
         "aggregate_like_count": 22
       },
       {
@@ -7019,7 +7033,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 4489,
+        "aggregate_play_count": 4492,
         "aggregate_like_count": 49
       },
       {
@@ -7032,7 +7046,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 8670,
+        "aggregate_play_count": 8675,
         "aggregate_like_count": 93
       },
       {
@@ -7045,7 +7059,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 7757,
+        "aggregate_play_count": 7762,
         "aggregate_like_count": 75
       },
       {
@@ -7071,7 +7085,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 5662,
+        "aggregate_play_count": 5672,
         "aggregate_like_count": 44
       },
       {
@@ -7084,8 +7098,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 352,
-        "aggregate_like_count": 5
+        "aggregate_play_count": 355,
+        "aggregate_like_count": 6
       },
       {
         "lyrics_id": "L-84",
@@ -7097,7 +7111,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 5520,
+        "aggregate_play_count": 5525,
         "aggregate_like_count": 44
       },
       {
@@ -7110,7 +7124,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 11530,
+        "aggregate_play_count": 11539,
         "aggregate_like_count": 115
       },
       {
@@ -7149,7 +7163,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 383,
+        "aggregate_play_count": 388,
         "aggregate_like_count": 7
       },
       {
@@ -7214,7 +7228,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 877,
+        "aggregate_play_count": 880,
         "aggregate_like_count": 4
       },
       {
@@ -7240,7 +7254,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": true,
         "has_youtube_embed": true,
-        "aggregate_play_count": 4004,
+        "aggregate_play_count": 4006,
         "aggregate_like_count": 52
       },
       {
@@ -7290,7 +7304,7 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-TUnq5K6T9gz6Lzs5-hw6yjw-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/worldsutra-russian-ish",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-TUnq5K6T9gz6Lzs5-hw6yjw-t500x500.jpg",
-    "playlist_total_plays": 6616,
+    "playlist_total_plays": 6626,
     "playlist_total_likes": 72,
     "playlist_track_count": 15,
     "playlist_duration_total": "1:01:23",
@@ -7310,7 +7324,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 3411,
+        "aggregate_play_count": 3419,
         "aggregate_like_count": 38
       }
     ]
@@ -7334,7 +7348,7 @@
     "songbook_art_url": "https://i1.sndcdn.com/artworks-V4ORYqjXscpH76UU-11PylA-t1080x1080.jpg",
     "playlist_url": "https://soundcloud.com/bananasutra/sets/worldsutra-span-k-ish",
     "playlist_artwork_url": "https://i1.sndcdn.com/artworks-V4ORYqjXscpH76UU-11PylA-t500x500.jpg",
-    "playlist_total_plays": 3385,
+    "playlist_total_plays": 3387,
     "playlist_total_likes": 37,
     "playlist_track_count": 4,
     "playlist_duration_total": "0:15:03",
@@ -7370,8 +7384,8 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 1576,
-        "aggregate_like_count": 19
+        "aggregate_play_count": 1881,
+        "aggregate_like_count": 22
       },
       {
         "lyrics_id": "L-51",
@@ -7383,7 +7397,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 3885,
+        "aggregate_play_count": 3887,
         "aggregate_like_count": 38
       },
       {
@@ -7396,7 +7410,7 @@
         "has_sc_catalog_listen": false,
         "has_youtube_video": false,
         "has_youtube_embed": false,
-        "aggregate_play_count": 4185,
+        "aggregate_play_count": 4203,
         "aggregate_like_count": 33
       }
     ]

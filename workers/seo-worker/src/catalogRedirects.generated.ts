@@ -37,7 +37,7 @@ export const CATALOG_REDIRECT_ENTRIES = [
   },
   {
     "from": "/songs/males-fantasies-vol2",
-    "to": "/songs/males-fantasies",
+    "to": "/songs/male-fantasies",
     "reason": "L-155 to L-154 (consolidate vols) [vol2 EP updated to 154] https://bananasutra.com/songs/males-fantasies-vol2/"
   },
   {
