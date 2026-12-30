@@ -264,6 +264,7 @@ OUT_LYRICS_MASTER_SYNC = os.path.join(OUT_DIR, 'SC-LYRICS-MASTER-SYNC.csv')
 # ONLY when the Airtable snapshot has no ep_description for that EP, so edits
 # made in Airtable always win. Safe to leave in place after import.
 EP_DESCRIPTION_DRAFTS = os.path.join(WORK_DIR, 'ep_description_drafts.csv')
+OUT_OVER_CAP        = os.path.join(OUT_DIR, 'SC-TRACKS-OVER-CAP.csv')
 OUT_SYNC            = os.path.join(OUT_DIR, 'SC-SYNC-REPORT.csv')
 OUT_PLAYLIST_MEMBERSHIP = os.path.join(OUT_DIR, 'SC-PLAYLIST-MEMBERSHIP.csv')
 OUT_PLAYLIST_GAPS     = os.path.join(OUT_DIR, 'SC-PLAYLIST-GAPS.csv')
@@ -275,6 +276,12 @@ OUT_PLAYLISTS_DATED = os.path.join(ARCHIVE_DIR, f'AT-PLAYLISTS-{RUN_DATE}.csv')
 # Filter thresholds
 MIN_PLAYS = 300
 MIN_LIKES = 5
+# Room in Airtable (free plan: 1,000 rows per base). After the threshold above, each
+# song keeps only its best tracks, so quiet songs are not punished for busy ones.
+# Lower to 3 to tighten. Exceptions always stay, whatever their rank.
+MAX_TRACKS_PER_SONG = 5
+ALWAYS_KEEP_PLAYS = 1000
+CAP_LIKE_WEIGHT = 40   # same score as the site: plays + 40 x likes
 
 # Substrings (ascii-folded ep+track blob) that suggest a track belongs in a core songbook.
 # Keyed by Airtable songbook_id; playlist-name theme tokens are added automatically.
@@ -321,6 +328,34 @@ SONGBOOK_STOPWORDS = frozenset({
     'be', 'but', 'mon', 'oui', 'water', 'friend', 'gone', 'etc', 'care', 'dogs', 'fly',
     'wet', 'poet', 'poetry', 'truth', 'why', 'god', 'kind', 'kindness', 'death', 'duck',
 })
+
+
+def split_by_song_cap(tracks: list[dict], max_per_song: int = MAX_TRACKS_PER_SONG) -> tuple[list[dict], list[dict]]:
+    """(kept, over_cap) for tracks that already passed the threshold. Order is preserved.
+
+    Kept: top `max_per_song` of each song by score, plus any track with 1,000+ plays,
+    marked as hidden gem, linked to its Suno take, or closely matched to a video.
+    Tracks with no lyrics_id are always kept: there is no song to rank them in.
+    """
+    def score(t):
+        return int(t.get('play_count') or 0) + CAP_LIKE_WEIGHT * int(t.get('like_count') or 0)
+    by_song = defaultdict(list)
+    for t in tracks:
+        if (t.get('lyrics_id') or '').strip():
+            by_song[t['lyrics_id'].strip()].append(t)
+    over = set()
+    for rows in by_song.values():
+        for t in sorted(rows, key=lambda t: (-score(t), str(t.get('track_id'))))[max_per_song:]:
+            protected = (
+                int(t.get('play_count') or 0) >= ALWAYS_KEEP_PLAYS
+                or (t.get('fav_track') or '').strip()
+                or (t.get('suno_url') or '').strip()
+                or (t.get('vid_match') or '').strip() in ('exact', 'close')
+            )
+            if not protected:
+                over.add(str(t.get('track_id')))
+    return ([t for t in tracks if str(t.get('track_id')) not in over],
+            [t for t in tracks if str(t.get('track_id')) in over])
 
 
 def engagement_rate_str_from_counts(plays: int, likes: int) -> str:
@@ -2273,6 +2308,16 @@ def main():
                             r.get('created_at', '') or '',
                         ),
                     })
+
+    out_tracks, over_cap = split_by_song_cap(out_tracks)
+    _over_ids = {str(t.get('track_id')) for t in over_cap}
+    qa_out = [q for q in qa_out if str(q.get('track_id')) not in _over_ids]
+    _write_csv(OUT_OVER_CAP,
+               [{**t, 'in_airtable': 'yes' if str(t.get('track_id')) in snapshot_by_id else 'no'} for t in over_cap],
+               ['lyrics_title', 'track_title', 'play_count', 'like_count', 'liked_track',
+                'primary_genre', 'in_airtable', 'sc_url', 'track_id', 'lyrics_id'])
+    print(f"  ✓ Top {MAX_TRACKS_PER_SONG} per song: {len(out_tracks)} kept, {len(over_cap)} over the cap "
+          f"({sum(str(t.get('track_id')) in snapshot_by_id for t in over_cap)} still in Airtable) → {os.path.basename(OUT_OVER_CAP)}")
 
     print(f"  ✓ Known tracks (filtered import set):      {known_count}")
     print(f"  ✓ New tracks (filtered import set):        {new_count}")
