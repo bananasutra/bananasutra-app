@@ -72,9 +72,10 @@ function normalizedTrackTitleForAzSort(title: string): string {
 export function sortTrackCatalog(list: TrackCatalogItem[], mode: TrackSortMode): TrackCatalogItem[] {
   const out = [...list]
   if (mode === 'newest') {
+    // Track's own upload date first: the song date moves when a new volume ships.
     out.sort((a, b) => {
-      const pa = Date.parse((a.song_published_at || '').trim()) || Date.parse((a.created_at || '').trim()) || 0
-      const pb = Date.parse((b.song_published_at || '').trim()) || Date.parse((b.created_at || '').trim()) || 0
+      const pa = Date.parse((a.created_at || '').trim()) || Date.parse((a.song_published_at || '').trim()) || 0
+      const pb = Date.parse((b.created_at || '').trim()) || Date.parse((b.song_published_at || '').trim()) || 0
       if (pb !== pa) return pb - pa
       return a.track_id.localeCompare(b.track_id)
     })
