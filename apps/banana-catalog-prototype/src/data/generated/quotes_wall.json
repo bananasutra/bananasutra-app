@@ -440,7 +440,7 @@
     "quote_id": "Q-59"
   },
   {
-    "quote": "Not everything that is faced can be changed, \nbut nothing can be changed until it is faced.",
+    "quote": "Not everything that is faced can be changed, but nothing can be changed until it is faced.",
     "muse": "James Baldwin",
     "primary_sutra": "BLOWsutra",
     "secondary_sutras": "GROWsutra",
@@ -480,7 +480,7 @@
     "quote_id": "Q-65"
   },
   {
-    "quote": "He who knows others is wise; \nhe who knows himself is enlightened.",
+    "quote": "He who knows others is wise; he who knows himself is enlightened.",
     "muse": "Lao Tzu",
     "primary_sutra": "KNOWsutra",
     "secondary_sutras": "BOWsutra",
@@ -1234,7 +1234,7 @@
   {
     "quote": "Our planet is a lonely speck in the great enveloping cosmic dark.",
     "muse": "Carl Sagan",
-    "primary_sutra": "BLOWsutra",
+    "primary_sutra": "BOWsutra",
     "secondary_sutras": "KNOWsutra",
     "core_topic": "TRUTH",
     "quote_id": "Q-170"
@@ -1246,5 +1246,69 @@
     "secondary_sutras": "KNOWsutra",
     "core_topic": "TRUTH",
     "quote_id": "Q-171"
+  },
+  {
+    "quote": "The wisest of all, in my opinion, is he who can, if only once a month, call himself a fool.",
+    "muse": "Fyodor Dostoyevski",
+    "primary_sutra": "SHOWsutra",
+    "secondary_sutras": "KNOWsutra",
+    "core_topic": "WISDOM",
+    "quote_id": "Q-172"
+  },
+  {
+    "quote": "Life is everywhere, life is in us ourselves, not outside.",
+    "muse": "Fyodor Dostoyevski",
+    "primary_sutra": "KNOWsutra",
+    "secondary_sutras": "GLOWsutra",
+    "core_topic": "BEAUTY",
+    "quote_id": "Q-173"
+  },
+  {
+    "quote": "Compassion is the chief law of human existence.",
+    "muse": "Fyodor Dostoyevski",
+    "primary_sutra": "KNOWsutra",
+    "secondary_sutras": "GROWsutra",
+    "core_topic": "PEACE",
+    "quote_id": "Q-174"
+  },
+  {
+    "quote": "Desire is no light thing.",
+    "muse": "Anne Carson",
+    "primary_sutra": "GROWsutra",
+    "secondary_sutras": "FLOWsutra",
+    "core_topic": "TRUTH",
+    "quote_id": "Q-175"
+  },
+  {
+    "quote": "I will not and cannot believe that evil is the normal condition of mankind.",
+    "muse": "Fyodor Dostoyevski",
+    "primary_sutra": "BLOWsutra",
+    "secondary_sutras": "GROWsutra",
+    "core_topic": "INJUSTICE",
+    "quote_id": "Q-176"
+  },
+  {
+    "quote": "There are no friends; only moments of friendship.",
+    "muse": "Jules Renard",
+    "primary_sutra": "KNOWsutra",
+    "secondary_sutras": "GLOWsutra",
+    "core_topic": "WISDOM",
+    "quote_id": "Q-177"
+  },
+  {
+    "quote": "Paradise does not exist, but we must nonetheless strive to be worthy of it.",
+    "muse": "Jules Renard",
+    "primary_sutra": "KNOWsutra",
+    "secondary_sutras": "GROWsutra",
+    "core_topic": "PEACE",
+    "quote_id": "Q-178"
+  },
+  {
+    "quote": "As I grow to understand life less and less, I learn to love it more and more.",
+    "muse": "Jules Renard",
+    "primary_sutra": "KNOWsutra",
+    "secondary_sutras": "GLOWsutra",
+    "core_topic": "KNOWLEDGE",
+    "quote_id": "Q-179"
   }
 ]

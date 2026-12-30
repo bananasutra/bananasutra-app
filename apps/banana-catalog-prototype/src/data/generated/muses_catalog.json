@@ -215,7 +215,7 @@
     "secondary_sutras": "",
     "themes": "poetry/language,truth-telling",
     "notes": "",
-    "quote_excerpt": "\"Not everything that is faced can be changed, \nbut nothing can be changed until it is faced.\"",
+    "quote_excerpt": "\"Not everything that is faced can be changed, but nothing can be changed until it is faced.\"",
     "wikipedia_url": "https://en.wikipedia.org/wiki/James_Baldwin",
     "song_count": 0
   },
@@ -551,11 +551,11 @@
     "birth_year": "1950",
     "death_year": "",
     "famous_works": "Eros the Bittersweet , The Beauty of the Husband, Men if Off Hours",
-    "core_sutra": "",
-    "secondary_sutras": "",
-    "themes": "",
+    "core_sutra": "GROWsutra",
+    "secondary_sutras": "GLOWsutra",
+    "themes": "poetry/language",
     "notes": "",
-    "quote_excerpt": "",
+    "quote_excerpt": "Desire is no light thing.",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Anne_Carson",
     "song_count": 0
   },
@@ -717,7 +717,7 @@
     "notes": "Kiss a Pulse' and 'She Wears the Words' are both built on her quote: 'Many people wish to be poets because they wish to wear the title,...",
     "quote_excerpt": "\"Many people wish to be poets because they wish to wear the title, but one should wish to celebrate more than one wishes to be celebrated.\"",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Lucille_Clifton",
-    "song_count": 3
+    "song_count": 4
   },
   {
     "muse": "Kurt Cobain",
@@ -1115,7 +1115,7 @@
     "secondary_sutras": "BLOWsutra,GROWsutra",
     "themes": "philosophy,truth-telling,suffering/redemption,morality",
     "notes": "",
-    "quote_excerpt": "Beauty will save the world.",
+    "quote_excerpt": "Beauty will save the world.,\"The wisest of all, in my opinion, is he who can, if only once a month, call himself a fool.\",\"Life is everywhere, life is in us ourselves, not...",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Fyodor_Dostoyevsky",
     "song_count": 0
   },
@@ -3035,7 +3035,7 @@
     "secondary_sutras": "GLOWsutra",
     "themes": "humor/satire",
     "notes": "in his Histoires naturelles he humanizes animals and animalizes men) and he was an active supporter of pacifism and anticlericalism...",
-    "quote_excerpt": "Laziness is nothing more than the habit of resting before you get tired.",
+    "quote_excerpt": "Laziness is nothing more than the habit of resting before you get tired.,There are no friends; only moments of friendship.,\"Paradise does not exist, but we must nonetheless...",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Jules_Renard",
     "song_count": 0
   },
@@ -3655,7 +3655,7 @@
     "secondary_sutras": "KNOWsutra,BOWsutra",
     "themes": "philosophy,spirituality/agnosticism,nature,wisdom",
     "notes": "",
-    "quote_excerpt": "\"He who knows others is wise; \nhe who knows himself is enlightened.\",Life is a series of natural and spontaneous changes. Don’t resist them; that only creates sorrow.",
+    "quote_excerpt": "He who knows others is wise; he who knows himself is enlightened.,Life is a series of natural and spontaneous changes. Don’t resist them; that only creates sorrow.",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Laozi",
     "song_count": 0
   },
