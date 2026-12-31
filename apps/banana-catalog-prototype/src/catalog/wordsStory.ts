@@ -4,7 +4,7 @@ import type { SongCatalogItem } from './types'
  * `/words` placement is **media-first**: only rows with no listener-facing audio path
  * (`wordsLyricsOnlyMedia`): no curated in-app SC, no SC catalog track from FULL v4,
  * no linked SC EP, and no YouTube row on file. Story chips optionally slice that pool by
- * Airtable `production_stage` (exposed as `lyrics_pipeline_status` in JSON): NEW/SUNO
+ * Airtable `production_stage` (exposed as `lyrics_pipeline_status` in JSON): NEW/SUNO/SUNO READY
  * (new seedling) and LANDR/LANDR READY (in the works). Other stages (e.g. PUBLISHED)
  * appear only under **All** — they are not a separate URL bucket.
  *
@@ -48,11 +48,11 @@ export function songOnWordsSurface(song: SongCatalogItem): boolean {
   return wordsLyricsOnlyMedia(song)
 }
 
-/** `production_stage` NEW or SUNO — lyrics-only early / exploration work. */
+/** `production_stage` NEW, SUNO or SUNO READY — lyrics-only early / exploration work. */
 export function wordsNewSeedling(song: SongCatalogItem): boolean {
   if (!wordsLyricsOnlyMedia(song)) return false
   const st = productionStageNorm(song)
-  return st === 'NEW' || st === 'SUNO'
+  return st === 'NEW' || st === 'SUNO' || st === 'SUNO READY'
 }
 
 /** `production_stage` LANDR or LANDR READY — lyrics-only studio pipeline (vol 2 etc. until audio ships in-app). */
