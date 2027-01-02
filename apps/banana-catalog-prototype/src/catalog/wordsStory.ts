@@ -4,8 +4,8 @@ import type { SongCatalogItem } from './types'
  * `/words` placement is **media-first**: only rows with no listener-facing audio path
  * (`wordsLyricsOnlyMedia`): no curated in-app SC, no SC catalog track from FULL v4,
  * no linked SC EP, and no YouTube row on file. Story chips optionally slice that pool by
- * Airtable `production_stage` (exposed as `lyrics_pipeline_status` in JSON): NEW/SUNO
- * (new seedling) and LANDR/LANDR READY (in the works). Other stages (e.g. PUBLISHED)
+ * Airtable `production_stage` (exposed as `lyrics_pipeline_status` in JSON), grouped by
+ * `SEEDLING_STAGES` and `WORKS_STAGES` below. Other stages (PARK, PUBLISHED…)
  * appear only under **All** — they are not a separate URL bucket.
  *
  * So if stage says LANDR but audio exists on SC (curated, catalog export, or EP) or YT,
@@ -17,6 +17,12 @@ import type { SongCatalogItem } from './types'
  * Legacy `wb=remakes` / `remake` / `published` → all (third bucket removed).
  */
 export type WordsStoryBucket = 'all' | 'seedling' | 'works'
+
+/** Words first: lyrics being written, or takes still in Suno. Stage list: docs/DATA-RELEASE-WORKFLOW.md. */
+const SEEDLING_STAGES: ReadonlySet<string> = new Set(['NEW', 'NEW READY', 'SUNO', 'SUNO READY'])
+
+/** Dubbed in her voice, not out yet. LANDR READY is retired, kept so older snapshots still build the same. */
+const WORKS_STAGES: ReadonlySet<string> = new Set(['LANDR', 'LANDR READY', 'ICLOUD', 'ICLOUD READY'])
 
 export function parseWordsStoryBucket(raw: string | null): WordsStoryBucket {
   const v = (raw ?? '').trim().toLowerCase()
@@ -48,18 +54,16 @@ export function songOnWordsSurface(song: SongCatalogItem): boolean {
   return wordsLyricsOnlyMedia(song)
 }
 
-/** `production_stage` NEW or SUNO — lyrics-only early / exploration work. */
+/** `production_stage` in `SEEDLING_STAGES` — lyrics-only early / exploration work. */
 export function wordsNewSeedling(song: SongCatalogItem): boolean {
   if (!wordsLyricsOnlyMedia(song)) return false
-  const st = productionStageNorm(song)
-  return st === 'NEW' || st === 'SUNO'
+  return SEEDLING_STAGES.has(productionStageNorm(song))
 }
 
-/** `production_stage` LANDR or LANDR READY — lyrics-only studio pipeline (vol 2 etc. until audio ships in-app). */
+/** `production_stage` in `WORKS_STAGES` — lyrics-only studio pipeline (vol 2 etc. until audio ships in-app). */
 export function wordsInTheWorks(song: SongCatalogItem): boolean {
   if (!wordsLyricsOnlyMedia(song)) return false
-  const st = productionStageNorm(song)
-  return st === 'LANDR' || st === 'LANDR READY'
+  return WORKS_STAGES.has(productionStageNorm(song))
 }
 
 export function songMatchesWordsBucket(song: SongCatalogItem, bucket: WordsStoryBucket): boolean {
