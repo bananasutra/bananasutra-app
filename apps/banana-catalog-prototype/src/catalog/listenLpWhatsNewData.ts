@@ -16,7 +16,11 @@ function parsePublishedAt(raw: string): number {
 }
 
 function songHasPlayableAudio(song: SongCatalogItem): boolean {
-  return Boolean(song.has_in_app_playback || song.has_sc_catalog_listen)
+  return Boolean(
+    song.has_in_app_playback ||
+      song.has_sc_catalog_listen ||
+      (song.primary_ep_url || '').includes('/sets/'),
+  )
 }
 
 function normalizeEpUrl(url: string): string {
@@ -59,6 +63,33 @@ function indexTracksByLyricsId(catalog: TrackCatalogItem[] | null): Map<string, 
     map.set(lyricsId, list)
   }
   return map
+}
+
+/**
+ * A new EP's tracks enter the track catalog only after they gain traction. Until then the
+ * catalog has nothing, or only older volumes that would sit under the new cover and date.
+ * Play the new EP itself instead: it loads on click, like a single track. The browse list
+ * has no `ep_volumes`, so compare EP links.
+ */
+function latestVolumeEpPlayable(
+  song: SongCatalogItem,
+  catalogTrack: TrackCatalogItem | null,
+): PlayableTrack | null {
+  const epUrl = latestReleaseEpUrl(song)
+  if (!epUrl.includes('/sets/')) return null
+  if (catalogTrack && normalizeEpUrl(catalogTrack.ep_url || '') === normalizeEpUrl(epUrl)) return null
+  return {
+    track_id: `ep-latest-${song.lyrics_id}`,
+    sc_url: epUrl,
+    track_title: song.lyrics_title,
+    lyrics_title: song.lyrics_title,
+    lyrics_id: song.lyrics_id,
+    sutra: song.sutra,
+    primary_genre: (song.discovery_top_track_genres || song.track_genres[0] || '').trim(),
+    lyrics_extract: (song.lyrics_extract || '').trim() || undefined,
+    cover_url: (song.cover_image_url || '').trim() || undefined,
+    url_slug: song.url_slug,
+  }
 }
 
 function pickBestCatalogTrack(
@@ -126,10 +157,12 @@ export function buildListenLpWhatsNewPicks(
   const byLyricsId = indexTracksByLyricsId(trackCatalog)
   const picks: ListenLpWhatsNewPick[] = []
   for (const song of songs) {
-    const catalogTrack = pickBestCatalogTrack(song, byLyricsId)
-    const track = catalogTrack
-      ? trackCatalogItemToPlayable(catalogTrack)
-      : catalogListenFallbackPlayable(song)
+    const bestTrack = pickBestCatalogTrack(song, byLyricsId)
+    const latestEp = latestVolumeEpPlayable(song, bestTrack)
+    const catalogTrack = latestEp ? null : bestTrack
+    const track =
+      latestEp ??
+      (catalogTrack ? trackCatalogItemToPlayable(catalogTrack) : catalogListenFallbackPlayable(song))
     if (!track?.sc_url?.trim()) continue
     picks.push({
       lyricsId: song.lyrics_id,
@@ -137,7 +170,7 @@ export function buildListenLpWhatsNewPicks(
       track,
       catalogTrack,
       songHref: songCatalogLinkTo(song.lyrics_title, song.url_slug, {
-        section: browseRowHasAudioSection(song) ? 'audio' : undefined,
+        section: latestEp || browseRowHasAudioSection(song) ? 'audio' : undefined,
         trackId: catalogTrack?.track_id,
       }),
     })
