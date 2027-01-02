@@ -2,15 +2,15 @@
   "sutra": [
     {
       "value": "BLOWsutra",
-      "count": 103
+      "count": 101
     },
     {
       "value": "KNOWsutra",
-      "count": 64
+      "count": 61
     },
     {
       "value": "GROWsutra",
-      "count": 59
+      "count": 58
     },
     {
       "value": "QUACKsutra",
@@ -22,11 +22,11 @@
     },
     {
       "value": "FLOWsutra",
-      "count": 39
+      "count": 38
     },
     {
       "value": "GLOWsutra",
-      "count": 31
+      "count": 30
     },
     {
       "value": "BOWsutra",
@@ -36,11 +36,11 @@
   "light_shadow": [
     {
       "value": "LIGHT",
-      "count": 226
+      "count": 219
     },
     {
       "value": "SHADOW",
-      "count": 194
+      "count": 193
     }
   ],
   "topic": [
@@ -49,16 +49,16 @@
       "count": 88
     },
     {
-      "value": "INJUSTICE",
-      "count": 65
+      "value": "BEAUTY",
+      "count": 63
     },
     {
-      "value": "BEAUTY",
-      "count": 64
+      "value": "INJUSTICE",
+      "count": 62
     },
     {
       "value": "WISDOM",
-      "count": 46
+      "count": 44
     },
     {
       "value": "TRUTH",
@@ -70,11 +70,11 @@
     },
     {
       "value": "PEACE",
-      "count": 35
+      "count": 34
     },
     {
       "value": "EGO",
-      "count": 28
+      "count": 27
     },
     {
       "value": "RELIGION",
@@ -88,11 +88,11 @@
     },
     {
       "value": "beBRAVE",
-      "count": 41
+      "count": 40
     },
     {
       "value": "seeEGO",
-      "count": 37
+      "count": 36
     },
     {
       "value": "seeHIStory",
@@ -100,22 +100,18 @@
     },
     {
       "value": "beFAIR",
-      "count": 28
-    },
-    {
-      "value": "beGRATEFUL",
-      "count": 25
+      "count": 26
     },
     {
       "value": "beSILLY",
       "count": 25
     },
     {
-      "value": "beCURIOUS",
+      "value": "beGRATEFUL",
       "count": 24
     },
     {
-      "value": "beWONDROUS",
+      "value": "beCURIOUS",
       "count": 23
     },
     {
@@ -131,8 +127,12 @@
       "count": 22
     },
     {
+      "value": "beWONDROUS",
+      "count": 22
+    },
+    {
       "value": "beBRIGHT",
-      "count": 15
+      "count": 14
     },
     {
       "value": "beWISE",
@@ -154,11 +154,11 @@
   "written_year": [
     {
       "value": "2025",
-      "count": 221
+      "count": 220
     },
     {
       "value": "2024",
-      "count": 159
+      "count": 152
     },
     {
       "value": "2026",
@@ -168,35 +168,35 @@
   "track_genre": [
     {
       "value": "DUB",
-      "count": 95
+      "count": 92
     },
     {
       "value": "LOFI",
-      "count": 75
+      "count": 73
     },
     {
       "value": "JAZZ",
-      "count": 71
-    },
-    {
-      "value": "INDIE",
       "count": 68
     },
     {
-      "value": "BURLESQUE",
-      "count": 65
+      "value": "INDIE",
+      "count": 63
     },
     {
-      "value": "BLUES",
-      "count": 55
+      "value": "BURLESQUE",
+      "count": 62
     },
     {
       "value": "FOLK",
-      "count": 54
+      "count": 51
+    },
+    {
+      "value": "BLUES",
+      "count": 49
     },
     {
       "value": "MANTRA",
-      "count": 18
+      "count": 17
     },
     {
       "value": "ROCK",
@@ -206,19 +206,19 @@
   "track_secondary_genre": [
     {
       "value": "INDIE",
-      "count": 92
-    },
-    {
-      "value": "JAZZ",
-      "count": 77
+      "count": 91
     },
     {
       "value": "FOLK",
       "count": 70
     },
     {
+      "value": "JAZZ",
+      "count": 70
+    },
+    {
       "value": "BURLESQUE",
-      "count": 67
+      "count": 66
     },
     {
       "value": "BLUES",
@@ -226,39 +226,39 @@
     },
     {
       "value": "MANTRA",
-      "count": 49
-    },
-    {
-      "value": "GIPSY",
       "count": 45
     },
     {
       "value": "LOFI",
-      "count": 45
+      "count": 43
+    },
+    {
+      "value": "GIPSY",
+      "count": 39
     },
     {
       "value": "DUB",
-      "count": 40
+      "count": 35
     },
     {
       "value": "RAGGA",
-      "count": 27
+      "count": 26
     },
     {
       "value": "CIRCUS",
-      "count": 24
+      "count": 23
     },
     {
       "value": "HIP HOP",
-      "count": 21
-    },
-    {
-      "value": "FLAMENCO",
-      "count": 19
+      "count": 18
     },
     {
       "value": "WALTZ",
       "count": 18
+    },
+    {
+      "value": "FLAMENCO",
+      "count": 15
     },
     {
       "value": "TANGO",
@@ -270,11 +270,11 @@
     },
     {
       "value": "WORLD",
-      "count": 8
+      "count": 7
     },
     {
       "value": "TECHNO",
-      "count": 7
+      "count": 6
     },
     {
       "value": "MOTORIK",
@@ -288,35 +288,35 @@
   "track_instrument": [
     {
       "value": "BASS",
-      "count": 147
+      "count": 146
     },
     {
       "value": "GUITAR",
-      "count": 98
+      "count": 95
     },
     {
       "value": "CELLO",
-      "count": 78
+      "count": 75
     },
     {
       "value": "BANJO",
-      "count": 71
+      "count": 67
     },
     {
       "value": "PIANO",
-      "count": 62
+      "count": 59
     },
     {
       "value": "ACCORDION",
-      "count": 45
+      "count": 42
     },
     {
       "value": "DRUM",
-      "count": 39
+      "count": 38
     },
     {
       "value": "BRASS",
-      "count": 21
+      "count": 19
     },
     {
       "value": "CLARINET",
@@ -324,14 +324,14 @@
     },
     {
       "value": "FIDDLE",
-      "count": 6
-    },
-    {
-      "value": "VOICE",
       "count": 5
     },
     {
       "value": "HARMONICA",
+      "count": 4
+    },
+    {
+      "value": "VOICE",
       "count": 4
     },
     {
@@ -342,31 +342,31 @@
   "track_mood": [
     {
       "value": "NERDY",
-      "count": 83
+      "count": 82
     },
     {
       "value": "TRIPPY",
-      "count": 80
+      "count": 73
     },
     {
       "value": "KINDLY",
-      "count": 72
+      "count": 70
     },
     {
       "value": "CHEEKY",
-      "count": 58
+      "count": 56
     },
     {
       "value": "PUNKY",
-      "count": 58
+      "count": 56
     },
     {
       "value": "RAINY",
-      "count": 51
+      "count": 49
     },
     {
       "value": "HOLY",
-      "count": 41
+      "count": 36
     },
     {
       "value": "FRENCHY",
@@ -384,17 +384,17 @@
     },
     {
       "value": "MIDBEAT",
-      "count": 90
+      "count": 85
     },
     {
       "value": "UPBEAT",
-      "count": 33
+      "count": 31
     }
   ],
   "lang": [
     {
       "value": "EN",
-      "count": 392
+      "count": 384
     },
     {
       "value": "FR",
