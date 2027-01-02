@@ -10,7 +10,7 @@ Outputs:
     includes `has_in_app_playback`, `has_sc_catalog_listen` / `sc_catalog_listen_url` (when no primary SC EP:
     optional **human overrides** CSV, then ``AT-TRACKS-FULL-v4.csv`` **re-bucketed by ``lyrics_id`` from the
     same snapshot's ``sc_tracks``** (so Airtable link fixes apply without re-running the SC pipeline),
-    then title-match on ``pipelines/sc/raw/bananasutra_sc_export.csv`` unless lyrics ``production_stage`` is ``SUNO`` or ``SUNO READY``),
+    then title-match on ``pipelines/sc/raw/bananasutra_sc_export.csv`` unless lyrics ``production_stage`` is in ``NO_TITLE_MATCH_STAGES``),
     search-only blobs (songbook, muse, SC titles when present,
     capped lyrics head / muse quote — not full lyrics search)
   src/data/generated/song_catalog_browse.json — slimmer `/songs` browse payload (cards + filters + sorting fields;
@@ -1542,8 +1542,9 @@ def title_lead_bonus(target: str, track_title_norm: str) -> int:
     return 0
 
 
-# Songs still in Suno (SUNO = to download, SUNO READY = on disk, ready to dub): no title-match to SoundCloud.
-SUNO_STAGES = frozenset({"SUNO", "SUNO READY"})
+# No released audio expected: never guess a SoundCloud track from a similar title.
+# PARK is here because most parked songs never left Suno. Explicit links still work.
+NO_TITLE_MATCH_STAGES = frozenset({"NEW READY", "SUNO", "SUNO READY", "PARK"})
 
 
 def lyric_pipeline_stage_upper(lyric: dict[str, Any]) -> str:
@@ -1689,7 +1690,7 @@ def fill_catalog_covers_from_soundcloud_raw_export(
             if str(song.get("cover_image_url") or "").strip():
                 continue
         pipeline_upper = str(song.get("lyrics_pipeline_status") or "").strip().upper()
-        if pipeline_upper in SUNO_STAGES:
+        if pipeline_upper in NO_TITLE_MATCH_STAGES:
             continue
         target = normalize_title_for_match(song.get("lyrics_title"))
         if not target:
@@ -2773,7 +2774,7 @@ def main() -> None:
                     sc_catalog_track_title = str(hit.get("track_title") or "").strip()
                     sc_catalog_listen_source = "full_v4"
                 if not sc_catalog_listen_url:
-                    allow_export_title_heuristic = lyric_pipeline_stage_upper(lyric) not in SUNO_STAGES
+                    allow_export_title_heuristic = lyric_pipeline_stage_upper(lyric) not in NO_TITLE_MATCH_STAGES
                     ex_u, ex_t = pick_listen_url_from_soundcloud_export_rows(
                         export_listen_rows,
                         lyric.get("song_title"),

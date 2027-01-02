@@ -6,12 +6,16 @@ import { wordsCardStoryBadge } from './wordsStory'
 const song = (stage: string, extra: Partial<SongCatalogItem> = {}) =>
   ({ lyrics_pipeline_status: stage, ...extra }) as SongCatalogItem
 
-test('NEW, SUNO and SUNO READY songs are new seedlings', () => {
-  for (const stage of ['NEW', 'SUNO', 'SUNO READY']) assert.equal(wordsCardStoryBadge(song(stage)), 'seedling')
+test('songs being written or still in Suno are new seedlings', () => {
+  for (const stage of ['NEW', 'NEW READY', 'SUNO', 'SUNO READY']) assert.equal(wordsCardStoryBadge(song(stage)), 'seedling')
 })
 
-test('LANDR and LANDR READY songs are in the works', () => {
-  for (const stage of ['LANDR', 'LANDR READY']) assert.equal(wordsCardStoryBadge(song(stage)), 'works')
+test('dubbed songs that are not out yet are in the works', () => {
+  for (const stage of ['LANDR', 'LANDR READY', 'iCLOUD', 'iCLOUD READY']) assert.equal(wordsCardStoryBadge(song(stage)), 'works')
+})
+
+test('parked, published and redirected songs have no badge', () => {
+  for (const stage of ['PARK', 'PUBLISHED', 'REDIRECTED', '']) assert.equal(wordsCardStoryBadge(song(stage)), null)
 })
 
 test('no badge once the song can be heard', () => {
