@@ -6,6 +6,11 @@ export const CATALOG_REDIRECT_ENTRIES = [
     "reason": "TEMPORARY..."
   },
   {
+    "from": "/songs/authentic-innovation-manifesto",
+    "to": "/songs/ai-manifesto",
+    "reason": "L-19 to L-13 (duplicate lyrics)"
+  },
+  {
     "from": "/songs/broken-whole-encore",
     "to": "/songs/broken-whole",
     "reason": "L-423 to L-346 (consolidate vols)"
@@ -14,6 +19,11 @@ export const CATALOG_REDIRECT_ENTRIES = [
     "from": "/songs/can-you-play-win-win-or-no",
     "to": "/songs/can-you-play-win-win-games-or-no",
     "reason": "song rename"
+  },
+  {
+    "from": "/songs/connecting-dots",
+    "to": "/songs/fool-on-a-mission-no-name-game",
+    "reason": "L-400 to L-78 (duplicate lyrics)"
   },
   {
     "from": "/songs/freakshow-king",
@@ -29,6 +39,11 @@ export const CATALOG_REDIRECT_ENTRIES = [
     "from": "/songs/i-ain-t-no-christian-like-bertrand",
     "to": "/songs/i-ain-t-no-christian",
     "reason": "song rename"
+  },
+  {
+    "from": "/songs/learn-the-signs",
+    "to": "/songs/ego-s-masquerade",
+    "reason": "L-139 to L-69 (duplicate lyrics)"
   },
   {
     "from": "/songs/like-a-criminal-strong-man",
@@ -56,6 +71,11 @@ export const CATALOG_REDIRECT_ENTRIES = [
     "reason": "song rename"
   },
   {
+    "from": "/songs/supreme-words-whoop-whoop",
+    "to": "/songs/fckonomics",
+    "reason": "L-235 to L-398 (duplicate lyrics)"
+  },
+  {
     "from": "/songs/the-grazed-duck-luck",
     "to": "/songs/the-luck-of-the-duck",
     "reason": "Song rename"
@@ -64,6 +84,21 @@ export const CATALOG_REDIRECT_ENTRIES = [
     "from": "/songs/the-seven-sutras-of-banana",
     "to": "/songs/seven-sutras-gone-banana/",
     "reason": "L-383 rename"
+  },
+  {
+    "from": "/songs/the-sound-of-a-wondering-mind",
+    "to": "/songs/life-s-a-song",
+    "reason": "L-402 to L-374 (duplicate lyrics)"
+  },
+  {
+    "from": "/songs/the-womp-womp-conquestor",
+    "to": "/songs/the-unhappiness-tango",
+    "reason": "L-241 to L-393 (duplicate lyrics)"
+  },
+  {
+    "from": "/songs/v-o-i-c-e-s-blessed-be",
+    "to": "/songs/blessed-be-your-voice",
+    "reason": "L-278 to L-34 (duplicate lyrics)"
   },
   {
     "from": "/songs/we-remember-what-we-remember-what-we-feel",

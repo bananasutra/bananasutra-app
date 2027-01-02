@@ -148,6 +148,30 @@ git checkout staging && git pull origin staging
 
 ---
 
+## Song stages (R113)
+
+`production_stage` in Airtable says what is left to do on a song. The site reads it as `lyrics_pipeline_status`. It never hides a song (`song_in_app` does that).
+
+| Stage | Left to do | Label on `/words` | SoundCloud title-match |
+|-------|------------|-------------------|------------------------|
+| NEW | Finish the lyrics | New seedling | yes |
+| NEW READY | Lyrics final, go to Suno | New seedling | no |
+| SUNO | Make, pick or download takes | New seedling | no |
+| SUNO READY | Takes on disk, ready to dub | New seedling | no |
+| LANDR | Choose and order the dubbed takes | In the works | yes |
+| iCLOUD | Cover, texts, video | In the works | yes |
+| iCLOUD READY | Just publish | In the works | yes |
+| PUBLISHED | Nothing | none | yes |
+| PARK | Not now | none | no |
+| REDIRECTED | Merged into another song | none | yes |
+
+- **Labels** only show on songs with nothing to hear. They live in `SEEDLING_STAGES` and `WORKS_STAGES` in `src/catalog/wordsStory.ts`. Any stage not listed there has no label.
+- **Title-match** is the last fallback that links a song to a SoundCloud track with a similar title. `NO_TITLE_MATCH_STAGES` in `scripts/build_artifacts.py` turns it off. Links set in Airtable or the overrides CSV always work.
+- LANDR READY is retired. The code still accepts it, so older snapshots build the same.
+- **Adding or renaming a stage in Airtable:** update both lists and this table, then run `npx tsx --test src/catalog/wordsStory.test.ts`.
+
+---
+
 ## Multi-volume SoundCloud EPs (R80)
 
 Songs with multiple `sc_eps` rows (different `ep_volume` values) publish as:

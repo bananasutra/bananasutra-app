@@ -203,7 +203,7 @@ export function pickListenDoorPreview(
   const top = pickTopTracksForListenLp(catalog)[0]
   if (!top) return null
   const song = bySlug.get((top.url_slug || '').trim())
-  const art = (song?.cover_image_url || top.list_cover_url || '').trim()
+  const art = (top.list_cover_url || song?.cover_image_url || '').trim()
   if (!art) return null
   return {
     title: top.lyrics_title || top.track_title,
@@ -442,7 +442,7 @@ export function buildListenerFavorites(
         genre: (t.primary_genre || '').trim(),
         duration: (t.duration_raw || '').trim(),
         plays: t.play_count || 0,
-        art: (song?.cover_image_url || t.list_cover_url || '').trim(),
+        art: (t.list_cover_url || song?.cover_image_url || '').trim(),
         scUrl: (t.sc_url || '').trim(),
         href: songCatalogLinkTo(t.lyrics_title, t.url_slug),
       }

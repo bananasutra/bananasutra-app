@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { buildListenLpWhatsNewPicks } from './listenLpWhatsNewData'
+import { buildListenLpWhatsNewPicks, pickWhatsNewSpotlightSongs } from './listenLpWhatsNewData'
 import type { SongCatalogItem, TrackCatalogItem } from './types'
 
 const OLD_EP = 'https://soundcloud.com/bananasutra/sets/hold-the-mic-babe-soul'
@@ -154,7 +154,7 @@ test('Whats New samples the latest volume top track, not all-time plays', () => 
   assert.match(hrefSearch(pick!.songHref), /t=2387678208/)
 })
 
-test('Whats New falls back to all-time top when the latest volume has no in-app tracks', () => {
+test('Whats New plays the latest EP when none of its tracks are in the catalog yet', () => {
   const song = makeSong()
   const tracks = [
     makeTrack({
@@ -167,7 +167,24 @@ test('Whats New falls back to all-time top when the latest volume has no in-app 
   ]
 
   const [pick] = buildListenLpWhatsNewPicks([song], tracks)
-  assert.equal(pick?.catalogTrack?.track_id, ALL_TIME_TOP_ID)
+  assert.equal(pick?.catalogTrack, null)
+  assert.equal(pick?.track.sc_url, NEW_EP)
+  assert.match(hrefSearch(pick!.songHref), /section=audio/)
+  assert.doesNotMatch(hrefSearch(pick!.songHref), /[?&]t=/)
+})
+
+test('Whats New plays the latest EP when the browse list carries no volumes', () => {
+  const song = makeSong({ ep_volumes: [] })
+  const [pick] = buildListenLpWhatsNewPicks([song], [makeTrack({ ep_url: OLD_EP })])
+  assert.equal(pick?.track.sc_url, NEW_EP)
+})
+
+test('Whats New includes a brand-new EP with no catalog tracks yet', () => {
+  const song = makeSong({ has_in_app_playback: false, ep_volumes: [], best_track_ids: [] })
+  assert.deepEqual(pickWhatsNewSpotlightSongs([song]).map((s) => s.lyrics_id), ['L-102'])
+  const [pick] = buildListenLpWhatsNewPicks([song], [])
+  assert.equal(pick?.track.sc_url, NEW_EP)
+  assert.match(hrefSearch(pick!.songHref), /section=audio/)
 })
 
 test('single-volume songs still pick the highest plays+likes track', () => {
